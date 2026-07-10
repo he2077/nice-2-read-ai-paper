@@ -4,6 +4,7 @@ A collection of AI research papers, curated and organized for easy reference. Th
 
 ---
 
+
 ## Papers by Topic
 
 This section organizes papers based on the topic or research area.
@@ -26,6 +27,7 @@ This section organizes papers based on the topic or research area.
     - [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://arxiv.org/abs/2305.10601) - May 2023
     - [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) - Oct 2022
   - **Agent Memory**
+    - [Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents](https://arxiv.org/abs/2607.08716) - Jul 2026
     - [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) - Oct 2023
 
 
@@ -88,4 +90,3 @@ This section organizes papers based on the topic or research area.
   - [Deep Speech 2: End-to-End Speech Recognition in English and Mandarin](https://arxiv.org/abs/1512.02595) - Dec 2015
 
 ---
-
