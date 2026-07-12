@@ -22,6 +22,7 @@ This section organizes papers based on the topic or research area.
     - [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155) - Oct 2023
     - [ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924) - Jul 2023
   - **Cognitive Agents**
+    - [Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People](https://arxiv.org/abs/2510.20886) - Apr 2026
     - [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427) - Sep 2023
     - [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://arxiv.org/abs/2305.10601) - May 2023
     - [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) - Oct 2022
@@ -38,16 +39,28 @@ This section organizes papers based on the topic or research area.
   - [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) - Jan 2022
  
 - **AI Reasoning**
+  - [DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search](https://arxiv.org/abs/2509.25454) - Apr 2026
   - [Competitive Programming with Large Reasoning Models](https://arxiv.org/abs/2502.06807) - Feb 2025
   - [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948) - Jan 2025
   - [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) - Jan 2025
  
 - **Transformer**
+  - [StochasTok: Improving Fine-Grained Subword Understanding in LLMs](https://arxiv.org/abs/2506.01687) - Apr 2026
   - [Transformers are Inherently Succinct](https://iclr.cc/virtual/2026/poster/10008853) - Apr 2026
   - [Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free](https://arxiv.org/abs/2505.06708) - May 2025
   - [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/abs/2404.19737) - Apr 2024
   - [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/) - 2022
+  - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) - Oct 2018
   - [Attention Is All You Need](https://arxiv.org/abs/1706.03762) - Jun 2017
+
+- **Optimization**
+  - [The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm](https://arxiv.org/abs/2505.16932) - Apr 2026
+
+- **Generative Models**
+  - [Partition Generative Modeling: Masked Modeling Without Masks](https://arxiv.org/abs/2505.18883) - Apr 2026
+
+- **Personalization**
+  - [PrefDisco: Benchmarking Proactive Personalized Reasoning](https://arxiv.org/abs/2510.00177) - Apr 2026
 
 - **Scaling Law**
   - [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) - Jab 2020
@@ -56,6 +69,7 @@ This section organizes papers based on the topic or research area.
   - [Understanding LSTM Networks](https://web.stanford.edu/class/cs379c/archive/2018/class_messages_listing/content/Artificial_Neural_Network_Technology_Tutorials/OlahLSTM-NEURAL-NETWORK-TUTORIAL-15.pdf) - Aug 2015
  
 - **Fine Tuning**
+  - [Multiplayer Nash Preference Optimization](https://arxiv.org/abs/2509.23102) - Apr 2026
   - [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://arxiv.org/abs/2305.18290) - May 2023
   - [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) - Mar 2022
   - [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) - Jun 2021
@@ -83,6 +97,8 @@ This section organizes papers based on the topic or research area.
 
   
 - **Explainable AI**
+  - [The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology](https://arxiv.org/abs/2505.20435) - Apr 2026
+  - [Identifying and Evaluating Inactive Heads in Pretrained LLMs](https://arxiv.org/abs/2504.03889) - Apr 2026
   - [Why Language Models Hallucinate](https://arxiv.org/abs/2509.04664) - Sep 2025
   - [Massive Activations in Large Language Models](https://arxiv.org/abs/2402.17762) - Feb 2024
 
