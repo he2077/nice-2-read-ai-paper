@@ -45,6 +45,7 @@ This section organizes papers based on the topic or research area.
   - [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) - Jan 2025
  
 - **Transformer**
+  - [Do Transformers Grok Succinct Algorithms? Mechanistic Evidence for Counting Circuits](https://aclanthology.org/2026.findings-acl.1301/) - Jul 2026
   - [StochasTok: Improving Fine-Grained Subword Understanding in LLMs](https://arxiv.org/abs/2506.01687) - Apr 2026
   - [Transformers are Inherently Succinct](https://iclr.cc/virtual/2026/poster/10008853) - Apr 2026
   - [Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free](https://arxiv.org/abs/2505.06708) - May 2025
