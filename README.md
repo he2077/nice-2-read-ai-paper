@@ -29,6 +29,8 @@ This section organizes papers based on the topic or research area.
   - **Agent Memory**
     - [Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents](https://arxiv.org/abs/2607.08716) - Jul 2026
     - [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) - Oct 2023
+  - **Multi-Agent Interaction**
+    - [Strategic Tradeoffs Between Humans and AI in Multi-Agent Bargaining](https://doi.org/10.1145/3742413.3789078) - Mar 2026
 
 
 - **Context Engineering**
@@ -55,6 +57,7 @@ This section organizes papers based on the topic or research area.
   - [Attention Is All You Need](https://arxiv.org/abs/1706.03762) - Jun 2017
 
 - **Optimization**
+  - [Simplicity and Complexity in Combinatorial Optimization](https://deepmind.google/research/publications/225507/) - Feb 2026
   - [The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm](https://arxiv.org/abs/2505.16932) - Apr 2026
 
 - **Generative Models**
@@ -92,16 +95,30 @@ This section organizes papers based on the topic or research area.
   - [DALL·E: Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092) - Feb 2021
 
 - **Vision**
+  - [Dynamic Reflections: Probing Video Representations with Text Alignment](https://deepmind.google/research/publications/193694/) - Apr 2026
+  - [TRecViT: A Recurrent Video Transformer](https://deepmind.google/research/publications/122591/) - Jan 2026
   - [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) - Feb 2021
   - [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) - Jun 2015
   - [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) - Dec 2012
 
   
 - **Explainable AI**
+  - [Neologism Learning for Controllability and Self-Verbalization](https://openreview.net/forum?id=wyolJ5sGCT) - Jan 2026
   - [The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology](https://arxiv.org/abs/2505.20435) - Apr 2026
   - [Identifying and Evaluating Inactive Heads in Pretrained LLMs](https://arxiv.org/abs/2504.03889) - Apr 2026
   - [Why Language Models Hallucinate](https://arxiv.org/abs/2509.04664) - Sep 2025
   - [Massive Activations in Large Language Models](https://arxiv.org/abs/2402.17762) - Feb 2024
+
+- **AI Safety and Alignment**
+  - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](https://openreview.net/forum?id=eNvsH5Ye2V) - Jan 2026
+  - [Multi-turn Evaluation of Anthropomorphic Behaviours in Large Language Models](https://openreview.net/forum?id=ZAx4c4ZH5Y) - Jan 2026
+  - [Cultivating Pluralism In Algorithmic Monoculture: The Community Alignment Dataset](https://openreview.net/forum?id=4hbwVQ6OMd) - Jan 2026
+
+- **Human-AI Interaction**
+  - [Real-Time Group Dynamics with LLM Facilitation: Evidence from a Charity Allocation Task](https://deepmind.google/research/publications/224297/) - Jun 2026
+
+- **Cognitive Science**
+  - [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) - Feb 2026
 
 - **Voice**
   - [Robust Speech Recognition via Large-Scale Weak Supervision](https://arxiv.org/abs/2212.04356) - Dec 2022
