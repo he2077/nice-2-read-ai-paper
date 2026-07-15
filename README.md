@@ -61,6 +61,7 @@ This section organizes papers based on the topic or research area.
   - [The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm](https://arxiv.org/abs/2505.16932) - Apr 2026
 
 - **Generative Models**
+  - [One-step Latent-free Image Generation with Pixel Mean Flows](https://openreview.net/forum?id=WUK8JIeetF) - Apr 2026
   - [Partition Generative Modeling: Masked Modeling Without Masks](https://arxiv.org/abs/2505.18883) - Apr 2026
 
 - **Personalization**
