@@ -125,6 +125,9 @@ This section organizes papers based on the topic or research area.
 - **AI for Science**
   - [Training AI Co-Scientists Using Rubric Rewards](https://openreview.net/forum?id=bTySLCPXHO) - Apr 2026
 
+- **Forecasting**
+  - [Curating the Future: A Scalable Recipe for Training Open-Ended Forecasters](https://icml.cc/virtual/2026/poster/63898) - Apr 2026
+
 - **Voice**
   - [Robust Speech Recognition via Large-Scale Weak Supervision](https://arxiv.org/abs/2212.04356) - Dec 2022
   - [Deep Speech 2: End-to-End Speech Recognition in English and Mandarin](https://arxiv.org/abs/1512.02595) - Dec 2015
