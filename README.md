@@ -77,6 +77,7 @@ This section organizes papers based on the topic or research area.
 - **Fine Tuning**
   - [Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision](https://openreview.net/forum?id=oWOYBP7uFd) - Apr 2026
   - [Multiplayer Nash Preference Optimization](https://arxiv.org/abs/2509.23102) - Apr 2026
+  - [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](https://iclr.cc/virtual/2026/poster/10007079) - Jan 2026
   - [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://arxiv.org/abs/2305.18290) - May 2023
   - [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) - Mar 2022
   - [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) - Jun 2021
