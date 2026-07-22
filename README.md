@@ -99,6 +99,7 @@ This section organizes papers based on the topic or research area.
   - [DALL·E: Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092) - Feb 2021
 
 - **Vision**
+  - [MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction](https://iclr.cc/virtual/2026/poster/10006562) - Apr 2026
   - [Dynamic Reflections: Probing Video Representations with Text Alignment](https://deepmind.google/research/publications/193694/) - Apr 2026
   - [TRecViT: A Recurrent Video Transformer](https://deepmind.google/research/publications/122591/) - Jan 2026
   - [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) - Feb 2021
