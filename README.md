@@ -57,6 +57,9 @@ This section organizes papers based on the topic or research area.
   - [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) - Oct 2018
   - [Attention Is All You Need](https://arxiv.org/abs/1706.03762) - Jun 2017
 
+- **Relational Learning**
+  - [Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data](https://iclr.cc/virtual/2026/poster/10007116) - Apr 2026
+
 - **Optimization**
   - [Simplicity and Complexity in Combinatorial Optimization](https://deepmind.google/research/publications/225507/) - Feb 2026
   - [The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm](https://arxiv.org/abs/2505.16932) - Apr 2026
