@@ -48,6 +48,13 @@ This section organizes papers based on the topic or research area.
   - [Competitive Programming with Large Reasoning Models](https://arxiv.org/abs/2502.06807) - Feb 2025
   - [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948) - Jan 2025
   - [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) - Jan 2025
+
+- **Recursive Self-Improvement**
+  - [Reflexion: Language Agents with Verbal Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html) - Dec 2023
+  - [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) - Dec 2023
+  - [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073) - Dec 2022
+  - [STaR: Self-Taught Reasoner Bootstrapping Reasoning With Reasoning](https://research.google/pubs/star-self-taught-reasoner-bootstrapping-reasoning-with-reasoning/) - Dec 2022
+  - [Large Language Models Can Self-Improve](https://aclanthology.org/2023.emnlp-main.67/) - Dec 2023
  
 - **Transformer**
   - [Do Transformers Grok Succinct Algorithms? Mechanistic Evidence for Counting Circuits](https://aclanthology.org/2026.findings-acl.1301/) - Jul 2026
