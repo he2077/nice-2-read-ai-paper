@@ -67,6 +67,7 @@ This section organizes papers based on the topic or research area.
   - [Attention Is All You Need](https://arxiv.org/abs/1706.03762) - Jun 2017
 
 - **Relational Learning**
+  - [PluRel: Synthetic Data unlocks Scaling Laws for Relational Foundation Models](https://arxiv.org/abs/2602.04029) - Apr 2026
   - [Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data](https://iclr.cc/virtual/2026/poster/10007116) - Apr 2026
 
 - **Optimization**
