@@ -50,6 +50,7 @@ This section organizes papers based on the topic or research area.
   - [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) - Jan 2025
 
 - **Recursive Self-Improvement**
+  - [On the Generalization Gap in Self-Evolving Language Model Reasoning](https://arxiv.org/abs/2606.01075) - Jun 2026
   - [Reflexion: Language Agents with Verbal Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html) - Dec 2023
   - [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) - Dec 2023
   - [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073) - Dec 2022
