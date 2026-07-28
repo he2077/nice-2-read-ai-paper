@@ -19,6 +19,7 @@ This section organizes papers based on the topic or research area.
   - **Agent Ready Language Models**
     - [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](https://arxiv.org/abs/2512.02556) - Dec 2025
   - **Multi-Agent**
+    - [Multi-Agent Teams Hold Experts Back](https://arxiv.org/abs/2602.01011) - Apr 2026
     - [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155) - Oct 2023
     - [ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924) - Jul 2023
   - **Cognitive Agents**
