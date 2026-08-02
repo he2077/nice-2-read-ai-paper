@@ -44,6 +44,7 @@ This section organizes papers based on the topic or research area.
   - [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) - Jan 2022
  
 - **AI Reasoning**
+  - [On the Emergence of Implicit Curriculum in RLVR Learning Dynamics](https://arxiv.org/abs/2602.14872) - Jun 2026
   - [From Growing to Looping: A Unified View of Iterative Computation in LLMs](https://icml.cc/virtual/2026/poster/65201) - Apr 2026
   - [DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search](https://arxiv.org/abs/2509.25454) - Apr 2026
   - [Competitive Programming with Large Reasoning Models](https://arxiv.org/abs/2502.06807) - Feb 2025
