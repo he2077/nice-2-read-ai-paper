@@ -92,6 +92,7 @@ This section organizes papers based on the topic or research area.
   - [Understanding LSTM Networks](https://web.stanford.edu/class/cs379c/archive/2018/class_messages_listing/content/Artificial_Neural_Network_Technology_Tutorials/OlahLSTM-NEURAL-NETWORK-TUTORIAL-15.pdf) - Aug 2015
  
 - **Fine Tuning**
+  - [Data Selection for Fine-tuning Vision Language Models via Cross Modal Alignment Trajectories](https://arxiv.org/abs/2510.01454) - Jul 2026
   - [Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision](https://openreview.net/forum?id=oWOYBP7uFd) - Apr 2026
   - [Expanding the Capabilities of Reinforcement Learning via Text Feedback](https://arxiv.org/abs/2602.02482) - Apr 2026
   - [Multiplayer Nash Preference Optimization](https://arxiv.org/abs/2509.23102) - Apr 2026
