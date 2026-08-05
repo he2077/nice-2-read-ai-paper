@@ -101,6 +101,9 @@ This section organizes papers based on the topic or research area.
   - [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) - Mar 2022
   - [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) - Jun 2021
 
+- **Data Selection**
+  - [Active Learning with Low-Rank Structure for Data Selection](https://arxiv.org/abs/2606.16045) - Jul 2026
+
 - **Code Generation**
   - [Qwen2.5-Coder Technical Report](https://arxiv.org/abs/2409.12186) - Sep 2024
   - [DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence](https://arxiv.org/abs/2401.14196) - Jan 2024
