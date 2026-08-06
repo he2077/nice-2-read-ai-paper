@@ -29,6 +29,7 @@ This section organizes papers based on the topic or research area.
     - [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) - Oct 2022
   - **Agent Memory**
     - [Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents](https://arxiv.org/abs/2607.08716) - Jul 2026
+    - [RE-TRAC: REcursive TRAjectory Compression for Deep Search Agents](https://arxiv.org/abs/2602.02486) - Jul 2026
     - [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) - Oct 2023
   - **Agent Evaluation**
     - [LiveResearchBench: A Live Benchmark for User-Centric Deep Research in the Wild](https://arxiv.org/abs/2510.14240) - Jan 2026
