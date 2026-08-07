@@ -143,6 +143,7 @@ This section organizes papers based on the topic or research area.
   - [Massive Activations in Large Language Models](https://arxiv.org/abs/2402.17762) - Feb 2024
 
 - **AI Safety and Alignment**
+  - [Optimizing Agent Planning for Security and Autonomy](https://arxiv.org/abs/2602.11416) - Feb 2026
   - [Curation Leaks: Membership Inference Attacks against Data Curation for Machine Learning](https://iclr.cc/virtual/2026/poster/10010896) - Jan 2026
   - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](https://openreview.net/forum?id=eNvsH5Ye2V) - Jan 2026
   - [Multi-turn Evaluation of Anthropomorphic Behaviours in Large Language Models](https://openreview.net/forum?id=ZAx4c4ZH5Y) - Jan 2026
