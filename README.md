@@ -19,6 +19,7 @@ This section organizes papers based on the topic or research area.
   - **Agent Ready Language Models**
     - [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](https://arxiv.org/abs/2512.02556) - Dec 2025
   - **Agent Training**
+    - [Scaling Agent Learning via Experience Synthesis](https://iclr.cc/virtual/2026/poster/10008483) - Apr 2026
     - [Generalizable End-to-End Tool-Use RL with Synthetic CodeGym](https://iclr.cc/virtual/2026/poster/10009588) - Apr 2026
   - **Multi-Agent**
     - [Multi-Agent Teams Hold Experts Back](https://arxiv.org/abs/2602.01011) - Apr 2026
