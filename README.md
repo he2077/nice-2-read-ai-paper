@@ -22,6 +22,7 @@ This section organizes papers based on the topic or research area.
     - [Scaling Agent Learning via Experience Synthesis](https://iclr.cc/virtual/2026/poster/10008483) - Apr 2026
     - [Generalizable End-to-End Tool-Use RL with Synthetic CodeGym](https://iclr.cc/virtual/2026/poster/10009588) - Apr 2026
   - **Multi-Agent**
+    - [CoMind: Towards Community-Driven Agents for Machine Learning Engineering](https://iclr.cc/virtual/2026/poster/10009716) - Apr 2026
     - [Multi-Agent Teams Hold Experts Back](https://arxiv.org/abs/2602.01011) - Apr 2026
     - [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155) - Oct 2023
     - [ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924) - Jul 2023
