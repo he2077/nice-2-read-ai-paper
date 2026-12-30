@@ -43,7 +43,7 @@ This section organizes papers based on the topic or research area.
   - [Scaling Long-Horizon Agent via Context Folding](https://openreview.net/forum?id=lNRgWoGfYg) - Jul 2026
   - [LLMs Get Lost In Multi-Turn Conversation](https://iclr.cc/virtual/2026/poster/10009146) - Apr 2026
   - [CL-bench: A Benchmark for Context Learning](https://arxiv.org/abs/2602.03587) - Feb 2026
-  - [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608) - Jun 2024
+  - [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques](https://arxiv.org/abs/2406.06608) - Jun 2024
   - [A Survey on In-context Learning](https://arxiv.org/abs/2301.00234) - Dec 2022
   - [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) - Jan 2022
  
@@ -85,10 +85,10 @@ This section organizes papers based on the topic or research area.
   - [PrefDisco: Benchmarking Proactive Personalized Reasoning](https://arxiv.org/abs/2510.00177) - Apr 2026
 
 - **Scaling Law**
-  - [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) - Jab 2020
+  - [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) - Jan 2020
  
 - **LSTM**
-  - [Understanding LSTM Networks](https://web.stanford.edu/class/cs379c/archive/2018/class_messages_listing/content/Artificial_Neural_Network_Technology_Tutorials/OlahLSTM-NEURAL-NETWORK-TUTORIAL-15.pdf) - Aug 2015
+  - [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) - Aug 2015
  
 - **Fine Tuning**
   - [Data Selection for Fine-tuning Vision Language Models via Cross Modal Alignment Trajectories](https://arxiv.org/abs/2510.01454) - Jul 2026
@@ -111,8 +111,8 @@ This section organizes papers based on the topic or research area.
   - [Sequence to Sequence Learning with Neural Networks](https://arxiv.org/abs/1409.3215) - Sep 2014
   - [Recurrent Neural Network Regularization](https://arxiv.org/abs/1409.2329) - Sep 2014
  
-- **Image/Video Difussion**
-  - [DALL·E 3: Improving Image Generation with Better Captions](https://arxiv.org/abs/2102.12092) - 2023
+- **Image/Video Diffusion**
+  - [DALL·E 3: Improving Image Generation with Better Captions](https://cdn.openai.com/papers/dall-e-3.pdf) - 2023
   - [DALL·E 2: Hierarchical Text-Conditional Image Generation with CLIP Latents](https://arxiv.org/abs/2204.06125) - Apr 2022
   - [DALL·E: Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092) - Feb 2021
 
