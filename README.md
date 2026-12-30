@@ -144,7 +144,7 @@ This section organizes papers based on the topic or research area.
  
 - **Image/Video Difussion**
   - [Seedance 2.0: Advancing Video Generation for World Complexity](https://arxiv.org/abs/2604.14148) - Apr 2026
-  - [DALL·E 3: Improving Image Generation with Better Captions](https://arxiv.org/abs/2102.12092) - 2023
+  - [DALL·E 3: Improving Image Generation with Better Captions](https://cdn.openai.com/papers/dall-e-3.pdf) - 2023
   - [DALL·E 2: Hierarchical Text-Conditional Image Generation with CLIP Latents](https://arxiv.org/abs/2204.06125) - Apr 2022
   - [DALL·E: Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092) - Feb 2021
 
