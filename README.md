@@ -1,6 +1,6 @@
 # Nice 2 Read: AI Papers
 
-125 AI papers and 11 articles worth reading, with **who published each one** and **how often it has been cited**.
+146 AI papers and 11 articles worth reading, with **who published each one** and **how often it has been cited**.
 
 **Jump to:** [Most cited](#most-cited) · [Rising in 2026](#rising-in-2026) · [Browse by institution](#browse-by-institution) · [Browse by topic](#browse-by-topic)
 
@@ -14,16 +14,16 @@
 
 | # | Paper | Published by | Citations | Date |
 |--:|:--|:--|--:|:--|
-| 1 | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | Google, University of Toronto | 212,951 | Jun&nbsp;2017 |
-| 2 | [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) | University of Toronto | 134,638 | Dec&nbsp;2012 |
-| 3 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) | Google | 129,584 | Oct&nbsp;2018 |
-| 4 | [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) | OpenAI | 64,549 | Feb&nbsp;2021 |
-| 5 | [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | University of Washington, Allen Institute for AI, Meta | 51,917 | Jun&nbsp;2015 |
-| 6 | [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | Microsoft | 28,989 | Jun&nbsp;2021 |
-| 7 | [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) | OpenAI | 27,417 | Mar&nbsp;2022 |
-| 8 | [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) | Google | 25,698 | Jan&nbsp;2022 |
-| 9 | [Sequence to Sequence Learning with Neural Networks](https://arxiv.org/abs/1409.3215) | Google | 23,243 | Sep&nbsp;2014 |
-| 10 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | Princeton, Google | 17,769† | Oct&nbsp;2022 |
+| 1 | [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) | Microsoft | 254,900 | Dec&nbsp;2015 |
+| 2 | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | Google, University of Toronto | 212,951 | Jun&nbsp;2017 |
+| 3 | [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) | University of Amsterdam, OpenAI, University of Toronto | 178,867 | Dec&nbsp;2014 |
+| 4 | [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) | University of Toronto | 134,638 | Dec&nbsp;2012 |
+| 5 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) | Google | 129,584 | Oct&nbsp;2018 |
+| 6 | [Long Short-Term Memory](https://doi.org/10.1162/neco.1997.9.8.1735) | TU Munich, IDSIA | 118,127 | Nov&nbsp;1997 |
+| 7 | [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929) | Google | 78,779 | Oct&nbsp;2020 |
+| 8 | [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165) | OpenAI, Johns Hopkins | 69,449 | May&nbsp;2020 |
+| 9 | [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) | OpenAI | 64,549 | Feb&nbsp;2021 |
+| 10 | [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | University of Washington, Allen Institute for AI, Meta | 51,917 | Jun&nbsp;2015 |
 
 ## Rising in 2026
 
@@ -49,14 +49,18 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 ### Companies
 
 <details>
-<summary><b>Google and Google DeepMind</b> · 27 papers</summary>
+<summary><b>Google and Google DeepMind</b> · 31 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
 | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 🏆&nbsp;212,951 | Jun&nbsp;2017 |
 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805) | 🏆&nbsp;129,584 | Oct&nbsp;2018 |
+| [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929) | 🏆&nbsp;78,779 | Oct&nbsp;2020 |
+| [Highly accurate protein structure prediction with AlphaFold](https://www.nature.com/articles/s41586-021-03819-2) | 🏆&nbsp;42,967 | Jul&nbsp;2021 |
+| [Distributed Representations of Words and Phrases and their Compositionality](https://arxiv.org/abs/1310.4546) | 🏆&nbsp;37,175 | Oct&nbsp;2013 |
 | [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) | 🏆&nbsp;25,698 | Jan&nbsp;2022 |
 | [Sequence to Sequence Learning with Neural Networks](https://arxiv.org/abs/1409.3215) | 🏆&nbsp;23,243 | Sep&nbsp;2014 |
+| [Mastering the game of Go with deep neural networks and tree search](https://www.nature.com/articles/nature16961) | 🏆&nbsp;20,032 | Jan&nbsp;2016 |
 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | 🏆&nbsp;17,769† | Oct&nbsp;2022 |
 | [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | ⭐&nbsp;6,359 | Dec&nbsp;2023 |
 | [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://arxiv.org/abs/2305.10601) | ⭐&nbsp;5,757 | May&nbsp;2023 |
@@ -84,11 +88,14 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>OpenAI</b> · 18 papers</summary>
+<summary><b>OpenAI</b> · 21 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
+| [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) | 🏆&nbsp;178,867 | Dec&nbsp;2014 |
+| [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165) | 🏆&nbsp;69,449 | May&nbsp;2020 |
 | [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) | 🏆&nbsp;64,549 | Feb&nbsp;2021 |
+| [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347) | 🏆&nbsp;35,799 | Jul&nbsp;2017 |
 | [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) | 🏆&nbsp;27,417 | Mar&nbsp;2022 |
 | [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374) | 🏆&nbsp;13,814 | Jul&nbsp;2021 |
 | [Robust Speech Recognition via Large-Scale Weak Supervision](https://arxiv.org/abs/2212.04356) | 🏆&nbsp;10,546 | Dec&nbsp;2022 |
@@ -110,11 +117,12 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>Meta</b> · 16 papers</summary>
+<summary><b>Meta</b> · 17 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
 | [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | 🏆&nbsp;51,917 | Jun&nbsp;2015 |
+| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | 🏆&nbsp;23,935 | May&nbsp;2020 |
 | [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243) | ⭐&nbsp;2,048 | Jan&nbsp;2023 |
 | [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/) | ⭐&nbsp;1,589 | Jun&nbsp;2025 |
 | [Revisiting Feature Prediction for Learning Visual Representations from Video](https://ai.meta.com/research/publications/revisiting-feature-prediction-for-learning-visual-representations-from-video/) | 978 | Feb&nbsp;2024 |
@@ -134,11 +142,12 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>Anthropic</b> · 15 papers and articles</summary>
+<summary><b>Anthropic</b> · 16 papers and articles</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
 | [Constitutional AI: Harmlessness from AI Feedback](https://arxiv.org/abs/2212.08073) | ⭐&nbsp;4,340 | Dec&nbsp;2022 |
+| [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](https://arxiv.org/abs/2311.12022) | ⭐&nbsp;4,332 | Nov&nbsp;2023 |
 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
 | [Verbalizable Representations Form a Global Workspace in Language Models](https://arxiv.org/abs/2607.15495) | 🔥&nbsp;222 | Jul&nbsp;2026 |
 | [Emotion Concepts and their Function in a Large Language Model](https://arxiv.org/abs/2604.07729) | 🔥&nbsp;111 | Apr&nbsp;2026 |
@@ -190,6 +199,20 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
+<summary><b>Microsoft</b> · 6 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) | 🏆&nbsp;254,900 | Dec&nbsp;2015 |
+| [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 🏆&nbsp;28,989 | Jun&nbsp;2021 |
+| [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155) | ⭐&nbsp;3,688 | Oct&nbsp;2023 |
+| [LLMs Get Lost In Multi-Turn Conversation](https://iclr.cc/virtual/2026/poster/10009146) | 692 | Apr&nbsp;2026 |
+| [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques](https://arxiv.org/abs/2406.06608) | 318 | Jun&nbsp;2024 |
+| [Optimizing Agent Planning for Security and Autonomy](https://arxiv.org/abs/2602.11416) | 32 | Feb&nbsp;2026 |
+
+</details>
+
+<details>
 <summary><b>Alibaba</b> · 5 papers</summary>
 
 | Paper | Citations | Date |
@@ -199,19 +222,6 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free](https://arxiv.org/abs/2505.06708) | 481 | May&nbsp;2025 |
 | [Qwen3-TTS Technical Report](https://arxiv.org/abs/2601.15621) | 🔥&nbsp;252 | Jan&nbsp;2026 |
 | [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](https://arxiv.org/abs/2608.30320) | 🔥&nbsp;206 | Aug&nbsp;2026 |
-
-</details>
-
-<details>
-<summary><b>Microsoft</b> · 5 papers</summary>
-
-| Paper | Citations | Date |
-|:--|--:|:--|
-| [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | 🏆&nbsp;28,989 | Jun&nbsp;2021 |
-| [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155) | ⭐&nbsp;3,688 | Oct&nbsp;2023 |
-| [LLMs Get Lost In Multi-Turn Conversation](https://iclr.cc/virtual/2026/poster/10009146) | 692 | Apr&nbsp;2026 |
-| [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques](https://arxiv.org/abs/2406.06608) | 318 | Jun&nbsp;2024 |
-| [Optimizing Agent Planning for Security and Autonomy](https://arxiv.org/abs/2602.11416) | 32 | Feb&nbsp;2026 |
 
 </details>
 
@@ -229,10 +239,11 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 ### Universities and Research Institutes
 
 <details>
-<summary><b>Stanford</b> · 22 papers</summary>
+<summary><b>Stanford</b> · 24 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
+| [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) | 🏆&nbsp;14,965 | Jun&nbsp;2023 |
 | [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://arxiv.org/abs/2305.18290) | 🏆&nbsp;12,491 | May&nbsp;2023 |
 | [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) | ⭐&nbsp;1,812 | Jan&nbsp;2025 |
 | [STaR: Self-Taught Reasoner Bootstrapping Reasoning With Reasoning](https://research.google/pubs/star-self-taught-reasoner-bootstrapping-reasoning-with-reasoning/) | ⭐&nbsp;1,427 | Dec&nbsp;2022 |
@@ -246,6 +257,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [Scaling Long-Horizon Agent via Context Folding](https://openreview.net/forum?id=lNRgWoGfYg) | 203 | Jul&nbsp;2026 |
 | [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | 190 | Feb&nbsp;2026 |
 | [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) | 🔥&nbsp;150 | Jan&nbsp;2026 |
+| [The Leaderboard Illusion](https://arxiv.org/abs/2504.20879) | 109 | Apr&nbsp;2025 |
 | [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2609.24972) | 99 | Sep&nbsp;2026 |
 | [LLM-as-a-Verifier: A General-Purpose Verification Framework](https://arxiv.org/abs/2607.05391) | 59 | Jul&nbsp;2026 |
 | [Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data](https://iclr.cc/virtual/2026/poster/10007116) | 55 | Apr&nbsp;2026 |
@@ -259,31 +271,13 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>CMU</b> · 13 papers</summary>
+<summary><b>UC Berkeley</b> · 16 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
-| [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | ⭐&nbsp;6,359 | Dec&nbsp;2023 |
-| [A Survey on In-context Learning](https://arxiv.org/abs/2301.00234) | ⭐&nbsp;1,321 | Dec&nbsp;2022 |
-| [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
-| [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) | 🔥&nbsp;454 | Feb&nbsp;2026 |
-| [Massive Activations in Large Language Models](https://arxiv.org/abs/2402.17762) | 445 | Feb&nbsp;2024 |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 373 | Oct&nbsp;2025 |
-| [Scaling Long-Horizon Agent via Context Folding](https://openreview.net/forum?id=lNRgWoGfYg) | 203 | Jul&nbsp;2026 |
-| [Mamba-3: Improved Sequence Modeling using State Space Principles](https://arxiv.org/abs/2603.15569) | 🔥&nbsp;191 | Mar&nbsp;2026 |
-| [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | 190 | Feb&nbsp;2026 |
-| [One-step Latent-free Image Generation with Pixel Mean Flows](https://openreview.net/forum?id=WUK8JIeetF) | 🔥&nbsp;102 | Apr&nbsp;2026 |
-| [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](https://iclr.cc/virtual/2026/poster/10007079) | 73 | Jan&nbsp;2026 |
-| [Expanding the Capabilities of Reinforcement Learning via Text Feedback](https://arxiv.org/abs/2602.02482) | 64 | Apr&nbsp;2026 |
-| [Generalizable End-to-End Tool-Use RL with Synthetic CodeGym](https://iclr.cc/virtual/2026/poster/10009588) | 21 | Apr&nbsp;2026 |
-
-</details>
-
-<details>
-<summary><b>UC Berkeley</b> · 13 papers</summary>
-
-| Paper | Citations | Date |
-|:--|--:|:--|
+| [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239) | 🏆&nbsp;40,174 | Jun&nbsp;2020 |
+| [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) | 🏆&nbsp;14,965 | Jun&nbsp;2023 |
+| [Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300) | 🏆&nbsp;11,242 | Sep&nbsp;2020 |
 | [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) | ⭐&nbsp;2,334 | Oct&nbsp;2023 |
 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
 | [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618) | 742 | Oct&nbsp;2025 |
@@ -301,12 +295,36 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>Princeton</b> · 12 papers</summary>
+<summary><b>CMU</b> · 15 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Learning representations by back-propagating errors](https://www.nature.com/articles/323533a0) | 🏆&nbsp;34,345 | Oct&nbsp;1986 |
+| [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) | 🏆&nbsp;14,965 | Jun&nbsp;2023 |
+| [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | ⭐&nbsp;6,359 | Dec&nbsp;2023 |
+| [A Survey on In-context Learning](https://arxiv.org/abs/2301.00234) | ⭐&nbsp;1,321 | Dec&nbsp;2022 |
+| [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
+| [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) | 🔥&nbsp;454 | Feb&nbsp;2026 |
+| [Massive Activations in Large Language Models](https://arxiv.org/abs/2402.17762) | 445 | Feb&nbsp;2024 |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 373 | Oct&nbsp;2025 |
+| [Scaling Long-Horizon Agent via Context Folding](https://openreview.net/forum?id=lNRgWoGfYg) | 203 | Jul&nbsp;2026 |
+| [Mamba-3: Improved Sequence Modeling using State Space Principles](https://arxiv.org/abs/2603.15569) | 🔥&nbsp;191 | Mar&nbsp;2026 |
+| [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | 190 | Feb&nbsp;2026 |
+| [One-step Latent-free Image Generation with Pixel Mean Flows](https://openreview.net/forum?id=WUK8JIeetF) | 🔥&nbsp;102 | Apr&nbsp;2026 |
+| [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](https://iclr.cc/virtual/2026/poster/10007079) | 73 | Jan&nbsp;2026 |
+| [Expanding the Capabilities of Reinforcement Learning via Text Feedback](https://arxiv.org/abs/2602.02482) | 64 | Apr&nbsp;2026 |
+| [Generalizable End-to-End Tool-Use RL with Synthetic CodeGym](https://iclr.cc/virtual/2026/poster/10009588) | 21 | Apr&nbsp;2026 |
+
+</details>
+
+<details>
+<summary><b>Princeton</b> · 14 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | 🏆&nbsp;17,769† | Oct&nbsp;2022 |
 | [Reflexion: Language Agents with Verbal Reinforcement Learning](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html) | ⭐&nbsp;7,952 | Dec&nbsp;2023 |
+| [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770) | ⭐&nbsp;5,924 | Oct&nbsp;2023 |
 | [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://arxiv.org/abs/2305.10601) | ⭐&nbsp;5,757 | May&nbsp;2023 |
 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
 | [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427) | 705 | Sep&nbsp;2023 |
@@ -314,6 +332,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 373 | Oct&nbsp;2025 |
 | [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques](https://arxiv.org/abs/2406.06608) | 318 | Jun&nbsp;2024 |
 | [Mamba-3: Improved Sequence Modeling using State Space Principles](https://arxiv.org/abs/2603.15569) | 🔥&nbsp;191 | Mar&nbsp;2026 |
+| [The Leaderboard Illusion](https://arxiv.org/abs/2504.20879) | 109 | Apr&nbsp;2025 |
 | [Continual Harness: Online Adaptation for Self-Improving Foundation Agents](https://arxiv.org/abs/2605.09998) | 86 | May&nbsp;2026 |
 | [Speculative Speculative Decoding](https://arxiv.org/abs/2603.03251) | 29 | Mar&nbsp;2026 |
 | [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) | 21 | Feb&nbsp;2026 |
@@ -321,7 +340,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>MIT</b> · 8 papers</summary>
+<summary><b>MIT</b> · 9 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -332,31 +351,18 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [Reinforcement Learning via Self-Distillation](https://arxiv.org/abs/2601.20802) | 🔥&nbsp;456 | Jan&nbsp;2026 |
 | [Self-Distillation Enables Continual Learning](https://arxiv.org/abs/2601.19897) | 🔥&nbsp;329 | Jan&nbsp;2026 |
 | [Recursive Language Models](https://arxiv.org/abs/2512.24601) | 135 | Dec&nbsp;2025 |
+| [The Leaderboard Illusion](https://arxiv.org/abs/2504.20879) | 109 | Apr&nbsp;2025 |
 | [One-step Latent-free Image Generation with Pixel Mean Flows](https://openreview.net/forum?id=WUK8JIeetF) | 🔥&nbsp;102 | Apr&nbsp;2026 |
 
 </details>
 
 <details>
-<summary><b>University of Washington</b> · 8 papers</summary>
+<summary><b>NYU</b> · 9 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
-| [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | 🏆&nbsp;51,917 | Jun&nbsp;2015 |
-| [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | ⭐&nbsp;6,359 | Dec&nbsp;2023 |
-| [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155) | ⭐&nbsp;3,688 | Oct&nbsp;2023 |
-| [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) | ⭐&nbsp;1,812 | Jan&nbsp;2025 |
-| [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
-| [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | 190 | Feb&nbsp;2026 |
-| [DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search](https://arxiv.org/abs/2509.25454) | 12 | Apr&nbsp;2026 |
-| [PrefDisco: Benchmarking Proactive Personalized Reasoning](https://arxiv.org/abs/2510.00177) | 12 | Apr&nbsp;2026 |
-
-</details>
-
-<details>
-<summary><b>NYU</b> · 7 papers</summary>
-
-| Paper | Citations | Date |
-|:--|--:|:--|
+| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | 🏆&nbsp;23,935 | May&nbsp;2020 |
+| [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](https://arxiv.org/abs/2311.12022) | ⭐&nbsp;4,332 | Nov&nbsp;2023 |
 | [Recurrent Neural Network Regularization](https://arxiv.org/abs/1409.2329) | ⭐&nbsp;3,144 | Sep&nbsp;2014 |
 | [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243) | ⭐&nbsp;2,048 | Jan&nbsp;2023 |
 | [Revisiting Feature Prediction for Learning Visual Representations from Video](https://ai.meta.com/research/publications/revisiting-feature-prediction-for-learning-visual-representations-from-video/) | 978 | Feb&nbsp;2024 |
@@ -368,7 +374,24 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>Allen Institute for AI</b> · 6 papers</summary>
+<summary><b>University of Washington</b> · 9 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | 🏆&nbsp;51,917 | Jun&nbsp;2015 |
+| [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | ⭐&nbsp;6,359 | Dec&nbsp;2023 |
+| [AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation](https://arxiv.org/abs/2308.08155) | ⭐&nbsp;3,688 | Oct&nbsp;2023 |
+| [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) | ⭐&nbsp;1,812 | Jan&nbsp;2025 |
+| [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
+| [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | 190 | Feb&nbsp;2026 |
+| [The Leaderboard Illusion](https://arxiv.org/abs/2504.20879) | 109 | Apr&nbsp;2025 |
+| [DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search](https://arxiv.org/abs/2509.25454) | 12 | Apr&nbsp;2026 |
+| [PrefDisco: Benchmarking Proactive Personalized Reasoning](https://arxiv.org/abs/2510.00177) | 12 | Apr&nbsp;2026 |
+
+</details>
+
+<details>
+<summary><b>Allen Institute for AI</b> · 7 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -377,6 +400,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) | ⭐&nbsp;1,812 | Jan&nbsp;2025 |
 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
 | [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | 190 | Feb&nbsp;2026 |
+| [The Leaderboard Illusion](https://arxiv.org/abs/2504.20879) | 109 | Apr&nbsp;2025 |
 | [PrefDisco: Benchmarking Proactive Personalized Reasoning](https://arxiv.org/abs/2510.00177) | 12 | Apr&nbsp;2026 |
 
 </details>
@@ -435,6 +459,30 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
+<summary><b>UCL</b> · 4 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | 🏆&nbsp;23,935 | May&nbsp;2020 |
+| [Reasoning Models Struggle to Control their Chains of Thought](https://arxiv.org/abs/2603.05706) | 43 | Mar&nbsp;2026 |
+| [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) | 21 | Feb&nbsp;2026 |
+| [From AGI to ASI](https://arxiv.org/abs/2606.12683) | 13 | Jun&nbsp;2026 |
+
+</details>
+
+<details>
+<summary><b>UIUC</b> · 4 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300) | 🏆&nbsp;11,242 | Sep&nbsp;2020 |
+| [Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](https://arxiv.org/abs/2503.09516) | ⭐&nbsp;1,993 | Mar&nbsp;2025 |
+| [Large Language Models Can Self-Improve](https://aclanthology.org/2023.emnlp-main.67/) | 992 | Dec&nbsp;2023 |
+| [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | 190 | Feb&nbsp;2026 |
+
+</details>
+
+<details>
 <summary><b>ELLIS Tübingen</b> · 3 papers</summary>
 
 | Paper | Citations | Date |
@@ -468,6 +516,17 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
+<summary><b>Johns Hopkins</b> · 3 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165) | 🏆&nbsp;69,449 | May&nbsp;2020 |
+| [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) | 🏆&nbsp;10,231 | Jan&nbsp;2020 |
+| [On the Theoretical Limitations of Embedding-Based Retrieval](https://arxiv.org/abs/2508.21038) | 180 | Aug&nbsp;2025 |
+
+</details>
+
+<details>
 <summary><b>Mila</b> · 3 papers</summary>
 
 | Paper | Citations | Date |
@@ -479,24 +538,13 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>UCL</b> · 3 papers</summary>
+<summary><b>UC San Diego</b> · 3 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
-| [Reasoning Models Struggle to Control their Chains of Thought](https://arxiv.org/abs/2603.05706) | 43 | Mar&nbsp;2026 |
-| [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) | 21 | Feb&nbsp;2026 |
-| [From AGI to ASI](https://arxiv.org/abs/2606.12683) | 13 | Jun&nbsp;2026 |
-
-</details>
-
-<details>
-<summary><b>UIUC</b> · 3 papers</summary>
-
-| Paper | Citations | Date |
-|:--|--:|:--|
-| [Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](https://arxiv.org/abs/2503.09516) | ⭐&nbsp;1,993 | Mar&nbsp;2025 |
-| [Large Language Models Can Self-Improve](https://aclanthology.org/2023.emnlp-main.67/) | 992 | Dec&nbsp;2023 |
-| [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | 190 | Feb&nbsp;2026 |
+| [Learning representations by back-propagating errors](https://www.nature.com/articles/323533a0) | 🏆&nbsp;34,345 | Oct&nbsp;1986 |
+| [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) | 🏆&nbsp;14,965 | Jun&nbsp;2023 |
+| [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) | 🔥&nbsp;150 | Jan&nbsp;2026 |
 
 </details>
 
@@ -511,29 +559,62 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 
 </details>
 
+<details>
+<summary><b>University of Chicago</b> · 3 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300) | 🏆&nbsp;11,242 | Sep&nbsp;2020 |
+| [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770) | ⭐&nbsp;5,924 | Oct&nbsp;2023 |
+| [Scaling Agent Learning via Experience Synthesis](https://iclr.cc/virtual/2026/poster/10008483) | 57 | Apr&nbsp;2026 |
+
+</details>
+
+<details>
+<summary><b>University of Toronto</b> · 3 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 🏆&nbsp;212,951 | Jun&nbsp;2017 |
+| [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) | 🏆&nbsp;178,867 | Dec&nbsp;2014 |
+| [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) | 🏆&nbsp;134,638 | Dec&nbsp;2012 |
+
+</details>
+
 ## Browse by Topic
 
 Newest first within each group.
 
 | Topic | Entries | What it covers |
 |:--|--:|:--|
+| [Foundations](#foundations) | 4 | Classic ideas that modern AI still builds on |
 | [Frontier Models](#frontier-models) | 5 | Technical reports for leading general-purpose models |
-| [Model Architecture](#model-architecture) | 12 | How the networks themselves are built |
+| [Model Architecture](#model-architecture) | 14 | How the networks themselves are built |
 | [Scaling and Inference](#scaling-and-inference) | 5 | Making models bigger, faster and cheaper to run |
-| [Fine-Tuning and Reinforcement Learning](#fine-tuning-and-reinforcement-learning) | 10 | Improving a model after pre-training |
+| [Fine-Tuning and Reinforcement Learning](#fine-tuning-and-reinforcement-learning) | 11 | Improving a model after pre-training |
 | [Continual Learning](#continual-learning) | 6 | Learning new things without forgetting old ones |
 | [Reasoning](#reasoning) | 9 | Step-by-step thinking, search and verification |
-| [Prompting, Context and Memory](#prompting-context-and-memory) | 14 | What goes into the context window, and what stays |
-| [Agents](#agents) | 17 | Models that act, use tools and work together |
+| [Prompting, Context and Memory](#prompting-context-and-memory) | 16 | What goes into the context window, and what stays |
+| [Agents](#agents) | 19 | Models that act, use tools and work together |
+| [Model Evaluation](#model-evaluation) | 5 | How to test models, and how tests can mislead |
 | [Self-Improving AI](#self-improving-ai) | 10 | Systems that learn from their own output or rewrite their own scaffolding |
 | [Code Generation](#code-generation) | 4 | Models that write software |
-| [Vision and World Models](#vision-and-world-models) | 10 | Understanding images and video |
-| [Image and Video Generation](#image-and-video-generation) | 5 | Creating images and video |
+| [Vision and World Models](#vision-and-world-models) | 12 | Understanding images and video |
+| [Image and Video Generation](#image-and-video-generation) | 7 | Creating images and video |
 | [Speech](#speech) | 3 | Recognizing and producing speech |
 | [Interpretability and Learning Theory](#interpretability-and-learning-theory) | 7 | Why models behave the way they do |
 | [Safety, Alignment and Security](#safety-alignment-and-security) | 10 | Keeping models honest, controlled and hard to attack |
 | [People and AI](#people-and-ai) | 4 | How people use AI and how it affects them |
-| [Science, Data and Forecasting](#science-data-and-forecasting) | 5 | AI applied to research, structured data and prediction |
+| [Science, Data and Forecasting](#science-data-and-forecasting) | 6 | AI applied to research, structured data and prediction |
+
+### Foundations
+
+| Paper | Published by | Citations | Date |
+|:--|:--|--:|:--|
+| [Mastering the game of Go with deep neural networks and tree search](https://www.nature.com/articles/nature16961) | Google DeepMind | 🏆&nbsp;20,032 | Jan&nbsp;2016 |
+| [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) | University of Amsterdam, OpenAI, University of Toronto | 🏆&nbsp;178,867 | Dec&nbsp;2014 |
+| [Distributed Representations of Words and Phrases and their Compositionality](https://arxiv.org/abs/1310.4546) | Google | 🏆&nbsp;37,175 | Oct&nbsp;2013 |
+| [Learning representations by back-propagating errors](https://www.nature.com/articles/323533a0) | UC San Diego, CMU | 🏆&nbsp;34,345 | Oct&nbsp;1986 |
 
 ### Frontier Models
 
@@ -571,8 +652,10 @@ Newest first within each group.
 |:--|:--|--:|:--|
 | [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) | Christopher Olah | Article | Aug&nbsp;2015 |
 | [The Unreasonable Effectiveness of Recurrent Neural Networks](https://karpathy.github.io/2015/05/21/rnn-effectiveness/) | Andrej Karpathy | Article | May&nbsp;2015 |
+| [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/abs/1409.0473) | Jacobs University Bremen, Université de Montréal | 🏆&nbsp;31,398 | Sep&nbsp;2014 |
 | [Sequence to Sequence Learning with Neural Networks](https://arxiv.org/abs/1409.3215) | Google | 🏆&nbsp;23,243 | Sep&nbsp;2014 |
 | [Recurrent Neural Network Regularization](https://arxiv.org/abs/1409.2329) | NYU, Google | ⭐&nbsp;3,144 | Sep&nbsp;2014 |
+| [Long Short-Term Memory](https://doi.org/10.1162/neco.1997.9.8.1735) | TU Munich, IDSIA | 🏆&nbsp;118,127 | Nov&nbsp;1997 |
 
 ### Scaling and Inference
 
@@ -598,6 +681,7 @@ Newest first within each group.
 | [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://arxiv.org/abs/2305.18290) | Stanford, CZ Biohub | 🏆&nbsp;12,491 | May&nbsp;2023 |
 | [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) | OpenAI | 🏆&nbsp;27,417 | Mar&nbsp;2022 |
 | [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | Microsoft | 🏆&nbsp;28,989 | Jun&nbsp;2021 |
+| [Proximal Policy Optimization Algorithms](https://arxiv.org/abs/1707.06347) | OpenAI | 🏆&nbsp;35,799 | Jul&nbsp;2017 |
 
 ### Continual Learning
 
@@ -634,6 +718,7 @@ Newest first within each group.
 | [CL-bench: A Benchmark for Context Learning](https://arxiv.org/abs/2602.03587) | Tencent, Fudan University | 65 | Feb&nbsp;2026 |
 | [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques](https://arxiv.org/abs/2406.06608) | University of Maryland, Learn Prompting, OpenAI, Stanford and others | 318 | Jun&nbsp;2024 |
 | [A Survey on In-context Learning](https://arxiv.org/abs/2301.00234) | Peking University, HK PolyU, ByteDance, Alibaba and others | ⭐&nbsp;1,321 | Dec&nbsp;2022 |
+| [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165) | OpenAI, Johns Hopkins | 🏆&nbsp;69,449 | May&nbsp;2020 |
 
 #### Long Context and Memory
 
@@ -654,6 +739,7 @@ Newest first within each group.
 | [Synthesizing scientific literature with retrieval-augmented language models](https://www.nature.com/articles/s41586-025-10072-4) | University of Washington, Allen Institute for AI, UIUC, CMU and others | 190 | Feb&nbsp;2026 |
 | [On the Theoretical Limitations of Embedding-Based Retrieval](https://arxiv.org/abs/2508.21038) | Google DeepMind, Johns Hopkins | 180 | Aug&nbsp;2025 |
 | [Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](https://arxiv.org/abs/2503.09516) | UIUC, UMass Amherst, Google | ⭐&nbsp;1,993 | Mar&nbsp;2025 |
+| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | Meta, UCL, NYU | 🏆&nbsp;23,935 | May&nbsp;2020 |
 
 ### Agents
 
@@ -693,6 +779,18 @@ Newest first within each group.
 | [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | Anthropic | Article | Jan&nbsp;2026 |
 | [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents](https://arxiv.org/abs/2504.12516) | OpenAI | 786 | Apr&nbsp;2025 |
 | [The Second Half](https://ysymyth.github.io/The-Second-Half/) | Shunyu Yao | Article | Apr&nbsp;2025 |
+| [τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains](https://arxiv.org/abs/2406.12045) | Sierra | ⭐&nbsp;2,251 | Jun&nbsp;2024 |
+| [SWE-bench: Can Language Models Resolve Real-World GitHub Issues?](https://arxiv.org/abs/2310.06770) | Princeton, University of Chicago | ⭐&nbsp;5,924 | Oct&nbsp;2023 |
+
+### Model Evaluation
+
+| Paper | Published by | Citations | Date |
+|:--|:--|--:|:--|
+| [The Leaderboard Illusion](https://arxiv.org/abs/2504.20879) | Cohere, Princeton, Stanford, MIT and others | 109 | Apr&nbsp;2025 |
+| [Humanity's Last Exam](https://arxiv.org/abs/2501.14249) | Center for AI Safety, Scale AI and others | 517 | Jan&nbsp;2025 |
+| [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](https://arxiv.org/abs/2311.12022) | NYU, Cohere, Anthropic | ⭐&nbsp;4,332 | Nov&nbsp;2023 |
+| [Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena](https://arxiv.org/abs/2306.05685) | UC Berkeley, UC San Diego, CMU, Stanford, MBZUAI | 🏆&nbsp;14,965 | Jun&nbsp;2023 |
+| [Measuring Massive Multitask Language Understanding](https://arxiv.org/abs/2009.03300) | UC Berkeley, UIUC, Columbia, University of Chicago | 🏆&nbsp;11,242 | Sep&nbsp;2020 |
 
 ### Self-Improving AI
 
@@ -744,6 +842,8 @@ Newest first within each group.
 | [MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction](https://iclr.cc/virtual/2026/poster/10006562) | Meta, Rice University | 60 | Apr&nbsp;2026 |
 | [DeepSeek-OCR 2: Visual Causal Flow](https://arxiv.org/abs/2601.20552) | DeepSeek | 🔥&nbsp;107 | Jan&nbsp;2026 |
 | [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) | OpenAI | 🏆&nbsp;64,549 | Feb&nbsp;2021 |
+| [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929) | Google | 🏆&nbsp;78,779 | Oct&nbsp;2020 |
+| [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) | Microsoft | 🏆&nbsp;254,900 | Dec&nbsp;2015 |
 | [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | University of Washington, Allen Institute for AI, Meta | 🏆&nbsp;51,917 | Jun&nbsp;2015 |
 | [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) | University of Toronto | 🏆&nbsp;134,638 | Dec&nbsp;2012 |
 
@@ -756,6 +856,8 @@ Newest first within each group.
 | [DALL·E 3: Improving Image Generation with Better Captions](https://cdn.openai.com/papers/dall-e-3.pdf) | OpenAI | ⭐&nbsp;2,029 | 2023 |
 | [DALL·E 2: Hierarchical Text-Conditional Image Generation with CLIP Latents](https://arxiv.org/abs/2204.06125) | OpenAI | ⭐&nbsp;9,969 | Apr&nbsp;2022 |
 | [DALL·E: Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092) | OpenAI | ⭐&nbsp;7,113 | Feb&nbsp;2021 |
+| [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239) | UC Berkeley | 🏆&nbsp;40,174 | Jun&nbsp;2020 |
+| [Generative Adversarial Nets](https://arxiv.org/abs/1406.2661) | Université de Montréal | 🏆&nbsp;23,372† | Jun&nbsp;2014 |
 
 ### Speech
 
@@ -817,10 +919,11 @@ Newest first within each group.
 | [Curating the Future: A Scalable Recipe for Training Open-Ended Forecasters](https://icml.cc/virtual/2026/poster/63898) | Max Planck Institutes, ELLIS Tübingen, University of Tübingen | 31 | Apr&nbsp;2026 |
 | [Towards Autonomous Mathematics Research](https://arxiv.org/abs/2602.10177) | Google DeepMind, UC Berkeley, Brown and others | 56 | Feb&nbsp;2026 |
 | [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) | Google DeepMind, Oxford, Princeton, UCL | 21 | Feb&nbsp;2026 |
+| [Highly accurate protein structure prediction with AlphaFold](https://www.nature.com/articles/s41586-021-03819-2) | Google DeepMind, Seoul National University | 🏆&nbsp;42,967 | Jul&nbsp;2021 |
 
 ## About the Numbers
 
-- **Citations** come from [Semantic Scholar](https://www.semanticscholar.org/), collected in late December 2026. They are a snapshot and will grow. † This count is from [OpenAlex](https://openalex.org/), because Semantic Scholar had no usable record; OpenAlex often counts higher.
+- **Citations** come from [Semantic Scholar](https://www.semanticscholar.org/), collected in late December 2026. They are a snapshot and will grow. † This count is from [OpenAlex](https://openalex.org/), because Semantic Scholar had no complete record; OpenAlex often counts higher.
 - **Article** marks blog posts and guides, which do not get citation counts. **–** means no count was found for a paper.
 - **Newer papers have had less time to be cited**, so a low number on a 2026 paper says little about its quality.
 - **Published by** lists the authors' institutions as given on the paper, or the author’s name for a personal blog. “and others” means the list was shortened.
