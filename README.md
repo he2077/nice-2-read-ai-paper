@@ -158,13 +158,13 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 |:--|--:|:--|
 | [A Survey on In-context Learning](https://arxiv.org/abs/2301.00234) | ⭐&nbsp;1,321 | Dec&nbsp;2022 |
 | [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) | 🔥&nbsp;454 | Feb&nbsp;2026 |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 373 | Oct&nbsp;2025 |
 | [Seedance 2.0: Advancing Video Generation for World Complexity](https://arxiv.org/abs/2604.14148) | 🔥&nbsp;251 | Apr&nbsp;2026 |
 | [Scaling Long-Horizon Agent via Context Folding](https://openreview.net/forum?id=lNRgWoGfYg) | 203 | Jul&nbsp;2026 |
 | [Seed2.0 Model Card: Towards Intelligence Frontier for Real-World Complexity](https://arxiv.org/abs/2607.00248) | 🔥&nbsp;149 | Jun&nbsp;2026 |
 | [CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation](https://arxiv.org/abs/2602.24286) | 95 | Feb&nbsp;2026 |
 | [EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments](https://arxiv.org/abs/2607.05155) | 33 | Jul&nbsp;2026 |
 | [Generalizable End-to-End Tool-Use RL with Synthetic CodeGym](https://iclr.cc/virtual/2026/poster/10009588) | 21 | Apr&nbsp;2026 |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | – | Oct&nbsp;2025 |
 
 </details>
 
@@ -249,13 +249,13 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
 | [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) | 🔥&nbsp;454 | Feb&nbsp;2026 |
 | [Massive Activations in Large Language Models](https://arxiv.org/abs/2402.17762) | 445 | Feb&nbsp;2024 |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 373 | Oct&nbsp;2025 |
 | [Scaling Long-Horizon Agent via Context Folding](https://openreview.net/forum?id=lNRgWoGfYg) | 203 | Jul&nbsp;2026 |
 | [Mamba-3: Improved Sequence Modeling using State Space Principles](https://arxiv.org/abs/2603.15569) | 🔥&nbsp;191 | Mar&nbsp;2026 |
 | [One-step Latent-free Image Generation with Pixel Mean Flows](https://openreview.net/forum?id=WUK8JIeetF) | 🔥&nbsp;102 | Apr&nbsp;2026 |
 | [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](https://iclr.cc/virtual/2026/poster/10007079) | 73 | Jan&nbsp;2026 |
 | [Expanding the Capabilities of Reinforcement Learning via Text Feedback](https://arxiv.org/abs/2602.02482) | 64 | Apr&nbsp;2026 |
 | [Generalizable End-to-End Tool-Use RL with Synthetic CodeGym](https://iclr.cc/virtual/2026/poster/10009588) | 21 | Apr&nbsp;2026 |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | – | Oct&nbsp;2025 |
 
 </details>
 
@@ -270,12 +270,12 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
 | [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427) | 705 | Sep&nbsp;2023 |
 | [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) | 🔥&nbsp;454 | Feb&nbsp;2026 |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 373 | Oct&nbsp;2025 |
 | [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques](https://arxiv.org/abs/2406.06608) | 318 | Jun&nbsp;2024 |
 | [Mamba-3: Improved Sequence Modeling using State Space Principles](https://arxiv.org/abs/2603.15569) | 🔥&nbsp;191 | Mar&nbsp;2026 |
 | [Continual Harness: Online Adaptation for Self-Improving Foundation Agents](https://arxiv.org/abs/2605.09998) | 86 | May&nbsp;2026 |
 | [Speculative Speculative Decoding](https://arxiv.org/abs/2603.03251) | 29 | Mar&nbsp;2026 |
 | [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) | 21 | Feb&nbsp;2026 |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | – | Oct&nbsp;2025 |
 
 </details>
 
@@ -365,9 +365,9 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence](https://arxiv.org/abs/2401.14196) | ⭐&nbsp;2,138 | Jan&nbsp;2024 |
 | [A Survey on In-context Learning](https://arxiv.org/abs/2301.00234) | ⭐&nbsp;1,321 | Dec&nbsp;2022 |
 | [Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces](https://arxiv.org/abs/2601.11868) | 🔥&nbsp;984 | Jan&nbsp;2026 |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 373 | Oct&nbsp;2025 |
 | [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](https://arxiv.org/abs/2601.07372) | 🔥&nbsp;144 | Jan&nbsp;2026 |
 | [DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation](https://arxiv.org/abs/2607.05147) | 🔥&nbsp;141 | Jul&nbsp;2026 |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | – | Oct&nbsp;2025 |
 
 </details>
 
@@ -437,7 +437,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 |:--|--:|:--|
 | [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243) | ⭐&nbsp;2,048 | Jan&nbsp;2023 |
 | [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/) | ⭐&nbsp;1,589 | Jun&nbsp;2025 |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | – | Oct&nbsp;2025 |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 373 | Oct&nbsp;2025 |
 
 </details>
 
@@ -558,7 +558,7 @@ Newest first within each group.
 | [LLM-as-a-Verifier: A General-Purpose Verification Framework](https://arxiv.org/abs/2607.05391) | Stanford, UC Berkeley, NVIDIA | 59 | Jul&nbsp;2026 |
 | [From Growing to Looping: A Unified View of Iterative Computation in LLMs](https://icml.cc/virtual/2026/poster/65201) | TU Munich, Helmholtz AI, Google | 18 | Apr&nbsp;2026 |
 | [DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search](https://arxiv.org/abs/2509.25454) | Stanford, University of Tokyo, RIKEN, UC Berkeley and others | 12 | Apr&nbsp;2026 |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | ByteDance, UC Santa Cruz, Princeton, Mila and others | – | Oct&nbsp;2025 |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | ByteDance, UC Santa Cruz, Princeton, Mila and others | 373 | Oct&nbsp;2025 |
 | [Competitive Programming with Large Reasoning Models](https://arxiv.org/abs/2502.06807) | OpenAI | 133 | Feb&nbsp;2025 |
 | [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948) | DeepSeek | ⭐&nbsp;6,809 | Jan&nbsp;2025 |
 | [s1: Simple test-time scaling](https://arxiv.org/abs/2501.19393) | Stanford, University of Washington, Allen Institute for AI, Contextual AI | ⭐&nbsp;1,812 | Jan&nbsp;2025 |
