@@ -53,7 +53,7 @@ This section organizes papers based on the topic or research area.
   - [Meta-Harness: End-to-End Optimization of Model Harnesses](https://arxiv.org/abs/2603.28052) - Mar 2026
   - [AutoHarness: improving LLM agents by automatically synthesizing a code harness](https://arxiv.org/abs/2603.03329) - Feb 2026
   - [CL-bench: A Benchmark for Context Learning](https://arxiv.org/abs/2602.03587) - Feb 2026
-  - [The Prompt Report: A Systematic Survey of Prompting Techniques](https://arxiv.org/abs/2406.06608) - Jun 2024
+  - [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques](https://arxiv.org/abs/2406.06608) - Jun 2024
   - [A Survey on In-context Learning](https://arxiv.org/abs/2301.00234) - Dec 2022
   - [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) - Jan 2022
  
@@ -113,10 +113,10 @@ This section organizes papers based on the topic or research area.
 
 - **Scaling Law**
   - [EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments](https://arxiv.org/abs/2607.05155) - Jul 2026
-  - [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) - Jab 2020
+  - [Scaling Laws for Neural Language Models](https://arxiv.org/abs/2001.08361) - Jan 2020
  
 - **LSTM**
-  - [Understanding LSTM Networks](https://web.stanford.edu/class/cs379c/archive/2018/class_messages_listing/content/Artificial_Neural_Network_Technology_Tutorials/OlahLSTM-NEURAL-NETWORK-TUTORIAL-15.pdf) - Aug 2015
+  - [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/) - Aug 2015
  
 - **Fine Tuning**
   - [Data Selection for Fine-tuning Vision Language Models via Cross Modal Alignment Trajectories](https://arxiv.org/abs/2510.01454) - Jul 2026
@@ -142,7 +142,7 @@ This section organizes papers based on the topic or research area.
   - [Sequence to Sequence Learning with Neural Networks](https://arxiv.org/abs/1409.3215) - Sep 2014
   - [Recurrent Neural Network Regularization](https://arxiv.org/abs/1409.2329) - Sep 2014
  
-- **Image/Video Difussion**
+- **Image/Video Diffusion**
   - [Seedance 2.0: Advancing Video Generation for World Complexity](https://arxiv.org/abs/2604.14148) - Apr 2026
   - [DALL·E 3: Improving Image Generation with Better Captions](https://cdn.openai.com/papers/dall-e-3.pdf) - 2023
   - [DALL·E 2: Hierarchical Text-Conditional Image Generation with CLIP Latents](https://arxiv.org/abs/2204.06125) - Apr 2022
