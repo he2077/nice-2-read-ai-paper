@@ -1,6 +1,6 @@
 # Nice 2 Read: AI Papers
 
-115 AI papers and 11 articles worth reading, with **who published each one** and **how often it has been cited**.
+119 AI papers and 11 articles worth reading, with **who published each one** and **how often it has been cited**.
 
 **Jump to:** [Most cited](#most-cited) · [Rising in 2026](#rising-in-2026) · [Browse by institution](#browse-by-institution) · [Browse by topic](#browse-by-topic)
 
@@ -49,7 +49,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 ### Companies
 
 <details>
-<summary><b>Google and Google DeepMind</b> · 24 papers</summary>
+<summary><b>Google and Google DeepMind</b> · 25 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -65,6 +65,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [STaR: Self-Taught Reasoner Bootstrapping Reasoning With Reasoning](https://research.google/pubs/star-self-taught-reasoner-bootstrapping-reasoning-with-reasoning/) | ⭐&nbsp;1,427 | Dec&nbsp;2022 |
 | [Large Language Models Can Self-Improve](https://aclanthology.org/2023.emnlp-main.67/) | 992 | Dec&nbsp;2023 |
 | [Gemma 4 Technical Report](https://arxiv.org/abs/2607.02770) | 🔥&nbsp;710 | Jul&nbsp;2026 |
+| [Continual Learning of Large Language Models: A Comprehensive Survey](https://arxiv.org/abs/2404.16789) | 440 | Apr&nbsp;2024 |
 | [AutoHarness: improving LLM agents by automatically synthesizing a code harness](https://arxiv.org/abs/2603.03329) | 🔥&nbsp;108 | Feb&nbsp;2026 |
 | [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2609.24972) | 99 | Sep&nbsp;2026 |
 | [Continual Harness: Online Adaptation for Self-Improving Foundation Agents](https://arxiv.org/abs/2605.09998) | 86 | May&nbsp;2026 |
@@ -106,7 +107,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>Meta</b> · 15 papers</summary>
+<summary><b>Meta</b> · 16 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -121,6 +122,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction](https://iclr.cc/virtual/2026/poster/10006562) | 60 | Apr&nbsp;2026 |
 | [Scaling Agent Learning via Experience Synthesis](https://iclr.cc/virtual/2026/poster/10008483) | 57 | Apr&nbsp;2026 |
 | [Cultivating Pluralism In Algorithmic Monoculture: The Community Alignment Dataset](https://openreview.net/forum?id=4hbwVQ6OMd) | 54 | Jan&nbsp;2026 |
+| [Continual Learning via Sparse Memory Finetuning](https://arxiv.org/abs/2510.15103) | 40 | Oct&nbsp;2025 |
 | [How Vulnerable Are AI Agents to Indirect Prompt Injections? Insights from a Large-Scale Public Competition](https://arxiv.org/abs/2603.15714) | 32 | Mar&nbsp;2026 |
 | [Training AI Co-Scientists Using Rubric Rewards](https://openreview.net/forum?id=bTySLCPXHO) | 32 | Apr&nbsp;2026 |
 | [Remember When It Matters: Proactive Memory Agent for Long-Horizon Agents](https://arxiv.org/abs/2607.08716) | 27 | Jul&nbsp;2026 |
@@ -210,10 +212,21 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 
 </details>
 
+<details>
+<summary><b>NVIDIA</b> · 3 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | ⭐&nbsp;6,359 | Dec&nbsp;2023 |
+| [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) | 🔥&nbsp;150 | Jan&nbsp;2026 |
+| [LLM-as-a-Verifier: A General-Purpose Verification Framework](https://arxiv.org/abs/2607.05391) | 59 | Jul&nbsp;2026 |
+
+</details>
+
 ### Universities and Research Institutes
 
 <details>
-<summary><b>Stanford</b> · 19 papers</summary>
+<summary><b>Stanford</b> · 20 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -227,6 +240,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) | 🔥&nbsp;454 | Feb&nbsp;2026 |
 | [The Prompt Report: A Systematic Survey of Prompt Engineering Techniques](https://arxiv.org/abs/2406.06608) | 318 | Jun&nbsp;2024 |
 | [Scaling Long-Horizon Agent via Context Folding](https://openreview.net/forum?id=lNRgWoGfYg) | 203 | Jul&nbsp;2026 |
+| [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) | 🔥&nbsp;150 | Jan&nbsp;2026 |
 | [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2609.24972) | 99 | Sep&nbsp;2026 |
 | [LLM-as-a-Verifier: A General-Purpose Verification Framework](https://arxiv.org/abs/2607.05391) | 59 | Jul&nbsp;2026 |
 | [Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data](https://iclr.cc/virtual/2026/poster/10007116) | 55 | Apr&nbsp;2026 |
@@ -280,7 +294,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>UC Berkeley</b> · 11 papers</summary>
+<summary><b>UC Berkeley</b> · 12 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -292,6 +306,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [LLM-as-a-Verifier: A General-Purpose Verification Framework](https://arxiv.org/abs/2607.05391) | 59 | Jul&nbsp;2026 |
 | [Scaling Agent Learning via Experience Synthesis](https://iclr.cc/virtual/2026/poster/10008483) | 57 | Apr&nbsp;2026 |
 | [Towards Autonomous Mathematics Research](https://arxiv.org/abs/2602.10177) | 56 | Feb&nbsp;2026 |
+| [Continual Learning via Sparse Memory Finetuning](https://arxiv.org/abs/2510.15103) | 40 | Oct&nbsp;2025 |
 | [There Will Be a Scientific Theory of Deep Learning](https://arxiv.org/abs/2604.21691) | 33 | Apr&nbsp;2026 |
 | [Speculative Decoding: Performance or Illusion?](https://arxiv.org/abs/2601.11580) | 32 | Dec&nbsp;2025 |
 | [DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search](https://arxiv.org/abs/2509.25454) | 12 | Apr&nbsp;2026 |
@@ -398,6 +413,18 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
+<summary><b>Tsinghua</b> · 4 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [A Comprehensive Survey of Continual Learning: Theory, Method and Application](https://arxiv.org/abs/2302.00487) | ⭐&nbsp;1,925 | Jan&nbsp;2023 |
+| [ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924) | ⭐&nbsp;1,706 | Jul&nbsp;2023 |
+| [Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free](https://arxiv.org/abs/2505.06708) | 481 | May&nbsp;2025 |
+| [CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation](https://arxiv.org/abs/2602.24286) | 95 | Feb&nbsp;2026 |
+
+</details>
+
+<details>
 <summary><b>ELLIS Tübingen</b> · 3 papers</summary>
 
 | Paper | Citations | Date |
@@ -442,17 +469,6 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>Tsinghua</b> · 3 papers</summary>
-
-| Paper | Citations | Date |
-|:--|--:|:--|
-| [ChatDev: Communicative Agents for Software Development](https://arxiv.org/abs/2307.07924) | ⭐&nbsp;1,706 | Jul&nbsp;2023 |
-| [Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free](https://arxiv.org/abs/2505.06708) | 481 | May&nbsp;2025 |
-| [CUDA Agent: Large-Scale Agentic RL for High-Performance CUDA Kernel Generation](https://arxiv.org/abs/2602.24286) | 95 | Feb&nbsp;2026 |
-
-</details>
-
-<details>
 <summary><b>UCL</b> · 3 papers</summary>
 
 | Paper | Citations | Date |
@@ -472,11 +488,12 @@ Newest first within each group.
 | [Frontier Models](#frontier-models) | 5 | Technical reports for leading general-purpose models |
 | [Model Architecture](#model-architecture) | 12 | How the networks themselves are built |
 | [Scaling and Inference](#scaling-and-inference) | 5 | Making models bigger, faster and cheaper to run |
-| [Fine-Tuning and Reinforcement Learning](#fine-tuning-and-reinforcement-learning) | 11 | Improving a model after pre-training |
+| [Fine-Tuning and Reinforcement Learning](#fine-tuning-and-reinforcement-learning) | 10 | Improving a model after pre-training |
+| [Continual Learning](#continual-learning) | 6 | Learning new things without forgetting old ones |
 | [Reasoning](#reasoning) | 9 | Step-by-step thinking, search and verification |
 | [Prompting, Context and Memory](#prompting-context-and-memory) | 9 | What goes into the context window, and what stays |
 | [Agents](#agents) | 16 | Models that act, use tools and work together |
-| [Self-Improving AI](#self-improving-ai) | 11 | Systems that learn from their own output or rewrite their own scaffolding |
+| [Self-Improving AI](#self-improving-ai) | 10 | Systems that learn from their own output or rewrite their own scaffolding |
 | [Code Generation](#code-generation) | 4 | Models that write software |
 | [Vision and World Models](#vision-and-world-models) | 10 | Understanding images and video |
 | [Image and Video Generation](#image-and-video-generation) | 5 | Creating images and video |
@@ -544,12 +561,22 @@ Newest first within each group.
 | [Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision](https://openreview.net/forum?id=oWOYBP7uFd) | Oxford, ELLIS Tübingen, Max Planck Institutes, Anthropic, Meta | 21 | Apr&nbsp;2026 |
 | [Multiplayer Nash Preference Optimization](https://arxiv.org/abs/2509.23102) | Stanford, Georgia Tech, University of Tokyo, RIKEN and others | 8 | Apr&nbsp;2026 |
 | [Reinforcement Learning via Self-Distillation](https://arxiv.org/abs/2601.20802) | ETH Zurich, Max Planck Institutes, MIT, Stanford | 🔥&nbsp;456 | Jan&nbsp;2026 |
-| [Self-Distillation Enables Continual Learning](https://arxiv.org/abs/2601.19897) | MIT, Improbable AI Lab, ETH Zurich | 🔥&nbsp;329 | Jan&nbsp;2026 |
 | [All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning](https://iclr.cc/virtual/2026/poster/10007079) | CMU, Cornell | 73 | Jan&nbsp;2026 |
 | [Thinking about High-Quality Human Data](https://lilianweng.github.io/posts/2024-02-05-human-data-quality/) | Lilian Weng | Article | Feb&nbsp;2024 |
 | [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://arxiv.org/abs/2305.18290) | Stanford, CZ Biohub | 🏆&nbsp;12,491 | May&nbsp;2023 |
 | [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) | OpenAI | 🏆&nbsp;27,417 | Mar&nbsp;2022 |
 | [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | Microsoft | 🏆&nbsp;28,989 | Jun&nbsp;2021 |
+
+### Continual Learning
+
+| Paper | Published by | Citations | Date |
+|:--|:--|--:|:--|
+| [Continual Harness: Online Adaptation for Self-Improving Foundation Agents](https://arxiv.org/abs/2605.09998) | Princeton, ARISE Foundation, Google DeepMind | 86 | May&nbsp;2026 |
+| [Self-Distillation Enables Continual Learning](https://arxiv.org/abs/2601.19897) | MIT, Improbable AI Lab, ETH Zurich | 🔥&nbsp;329 | Jan&nbsp;2026 |
+| [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) | Stanford, NVIDIA, Astera Institute, UC San Diego and others | 🔥&nbsp;150 | Jan&nbsp;2026 |
+| [Continual Learning via Sparse Memory Finetuning](https://arxiv.org/abs/2510.15103) | Meta, UC Berkeley | 40 | Oct&nbsp;2025 |
+| [Continual Learning of Large Language Models: A Comprehensive Survey](https://arxiv.org/abs/2404.16789) | Rutgers, Google | 440 | Apr&nbsp;2024 |
+| [A Comprehensive Survey of Continual Learning: Theory, Method and Application](https://arxiv.org/abs/2302.00487) | Tsinghua | ⭐&nbsp;1,925 | Jan&nbsp;2023 |
 
 ### Reasoning
 
@@ -632,7 +659,6 @@ Newest first within each group.
 |:--|:--|--:|:--|
 | [RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2609.24972) | Google, UNC Chapel Hill, Stanford, WashU | 99 | Sep&nbsp;2026 |
 | [Harness Engineering for Self-Improvement](https://lilianweng.github.io/posts/2026-07-04-harness/) | Lilian Weng | Article | Jul&nbsp;2026 |
-| [Continual Harness: Online Adaptation for Self-Improving Foundation Agents](https://arxiv.org/abs/2605.09998) | Princeton, ARISE Foundation, Google DeepMind | 86 | May&nbsp;2026 |
 | [Meta-Harness: End-to-End Optimization of Model Harnesses](https://arxiv.org/abs/2603.28052) | Stanford, MIT, KRAFTON | 🔥&nbsp;524 | Mar&nbsp;2026 |
 | [Hyperagents](https://arxiv.org/abs/2603.19461) | UBC, Vector Institute, University of Edinburgh, NYU, Meta | 94 | Mar&nbsp;2026 |
 | [AutoHarness: improving LLM agents by automatically synthesizing a code harness](https://arxiv.org/abs/2603.03329) | Google DeepMind | 🔥&nbsp;108 | Feb&nbsp;2026 |
@@ -751,7 +777,7 @@ Newest first within each group.
 
 ## About the Numbers
 
-- **Citations** come from [Semantic Scholar](https://www.semanticscholar.org/), collected on 29 December 2026. They are a snapshot and will grow. † This count is from [OpenAlex](https://openalex.org/), because Semantic Scholar had no usable record; OpenAlex often counts higher.
+- **Citations** come from [Semantic Scholar](https://www.semanticscholar.org/), collected in late December 2026. They are a snapshot and will grow. † This count is from [OpenAlex](https://openalex.org/), because Semantic Scholar had no usable record; OpenAlex often counts higher.
 - **Article** marks blog posts and guides, which do not get citation counts. **–** means no count was found for a paper.
 - **Newer papers have had less time to be cited**, so a low number on a 2026 paper says little about its quality.
 - **Published by** lists the authors' institutions as given on the paper, or the author’s name for a personal blog. “and others” means the list was shortened.
