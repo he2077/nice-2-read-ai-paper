@@ -37,8 +37,6 @@ This section organizes papers based on the topic or research area.
     - [MemGPT: Towards LLMs as Operating Systems](https://arxiv.org/abs/2310.08560) - Oct 2023
   - **Agent Evaluation**
     - [LiveResearchBench: A Live Benchmark for User-Centric Deep Research in the Wild](https://arxiv.org/abs/2510.14240) - Jan 2026
-  - **Multi-Agent Interaction**
-    - [Strategic Tradeoffs Between Humans and AI in Multi-Agent Bargaining](https://doi.org/10.1145/3742413.3789078) - Mar 2026
 
 
 - **Context Engineering**
@@ -50,7 +48,6 @@ This section organizes papers based on the topic or research area.
   - [Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) - Jan 2022
  
 - **AI Reasoning**
-  - [On the Emergence of Implicit Curriculum in RLVR Learning Dynamics](https://arxiv.org/abs/2602.14872) - Jun 2026
   - [From Growing to Looping: A Unified View of Iterative Computation in LLMs](https://icml.cc/virtual/2026/poster/65201) - Apr 2026
   - [DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Monte Carlo Tree Search](https://arxiv.org/abs/2509.25454) - Apr 2026
   - [Competitive Programming with Large Reasoning Models](https://arxiv.org/abs/2502.06807) - Feb 2025
@@ -66,7 +63,6 @@ This section organizes papers based on the topic or research area.
   - [Large Language Models Can Self-Improve](https://aclanthology.org/2023.emnlp-main.67/) - Dec 2023
  
 - **Transformer**
-  - [Do Transformers Grok Succinct Algorithms? Mechanistic Evidence for Counting Circuits](https://aclanthology.org/2026.findings-acl.1301/) - Jul 2026
   - [StochasTok: Improving Fine-Grained Subword Understanding in LLMs](https://arxiv.org/abs/2506.01687) - Apr 2026
   - [Transformers are Inherently Succinct](https://iclr.cc/virtual/2026/poster/10008853) - Apr 2026
   - [Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free](https://arxiv.org/abs/2505.06708) - May 2025
@@ -76,16 +72,13 @@ This section organizes papers based on the topic or research area.
   - [Attention Is All You Need](https://arxiv.org/abs/1706.03762) - Jun 2017
 
 - **Relational Learning**
-  - [PluRel: Synthetic Data unlocks Scaling Laws for Relational Foundation Models](https://arxiv.org/abs/2602.04029) - Apr 2026
   - [Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data](https://iclr.cc/virtual/2026/poster/10007116) - Apr 2026
 
 - **Optimization**
-  - [Simplicity and Complexity in Combinatorial Optimization](https://deepmind.google/research/publications/225507/) - Feb 2026
   - [The Polar Express: Optimal Matrix Sign Methods and Their Application to the Muon Algorithm](https://arxiv.org/abs/2505.16932) - Apr 2026
 
 - **Generative Models**
   - [One-step Latent-free Image Generation with Pixel Mean Flows](https://openreview.net/forum?id=WUK8JIeetF) - Apr 2026
-  - [Partition Generative Modeling: Masked Modeling Without Masks](https://arxiv.org/abs/2505.18883) - Apr 2026
   - [Diffusion Controller: Framework, Algorithms and Parameterization](https://arxiv.org/abs/2603.06981) - Mar 2026
 
 - **Personalization**
@@ -107,9 +100,6 @@ This section organizes papers based on the topic or research area.
   - [Training language models to follow instructions with human feedback](https://arxiv.org/abs/2203.02155) - Mar 2022
   - [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) - Jun 2021
 
-- **Data Selection**
-  - [Active Learning with Low-Rank Structure for Data Selection](https://arxiv.org/abs/2606.16045) - Jul 2026
-
 - **Code Generation**
   - [Qwen2.5-Coder Technical Report](https://arxiv.org/abs/2409.12186) - Sep 2024
   - [DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence](https://arxiv.org/abs/2401.14196) - Jan 2024
@@ -129,7 +119,6 @@ This section organizes papers based on the topic or research area.
 - **Vision**
   - [MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction](https://iclr.cc/virtual/2026/poster/10006562) - Apr 2026
   - [Dynamic Reflections: Probing Video Representations with Text Alignment](https://deepmind.google/research/publications/193694/) - Apr 2026
-  - [TRecViT: A Recurrent Video Transformer](https://deepmind.google/research/publications/122591/) - Jan 2026
   - [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020) - Feb 2021
   - [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) - Jun 2015
   - [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) - Dec 2012
@@ -137,25 +126,20 @@ This section organizes papers based on the topic or research area.
 - **AI Evaluation**
   - [Are Large Reasoning Models Interruptible?](https://arxiv.org/abs/2510.11713) - Jun 2026
   - [The Generalization Spectrum: A Chromatographic Approach to Evaluating Learning Algorithms](https://arxiv.org/abs/2606.25450) - Jun 2026
-  - [Are LLM Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations](https://arxiv.org/abs/2601.22548) - Apr 2026
 
   
 - **Explainable AI**
   - [Neologism Learning for Controllability and Self-Verbalization](https://openreview.net/forum?id=wyolJ5sGCT) - Jan 2026
-  - [The Shape of Adversarial Influence: Characterizing LLM Latent Spaces with Persistent Homology](https://arxiv.org/abs/2505.20435) - Apr 2026
-  - [Identifying and Evaluating Inactive Heads in Pretrained LLMs](https://arxiv.org/abs/2504.03889) - Apr 2026
   - [Why Language Models Hallucinate](https://arxiv.org/abs/2509.04664) - Sep 2025
   - [Massive Activations in Large Language Models](https://arxiv.org/abs/2402.17762) - Feb 2024
 
 - **AI Safety and Alignment**
   - [Optimizing Agent Planning for Security and Autonomy](https://arxiv.org/abs/2602.11416) - Feb 2026
-  - [Curation Leaks: Membership Inference Attacks against Data Curation for Machine Learning](https://iclr.cc/virtual/2026/poster/10010896) - Jan 2026
   - [Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks](https://openreview.net/forum?id=eNvsH5Ye2V) - Jan 2026
   - [Multi-turn Evaluation of Anthropomorphic Behaviours in Large Language Models](https://openreview.net/forum?id=ZAx4c4ZH5Y) - Jan 2026
   - [Cultivating Pluralism In Algorithmic Monoculture: The Community Alignment Dataset](https://openreview.net/forum?id=4hbwVQ6OMd) - Jan 2026
 
 - **Human-AI Interaction**
-  - [Real-Time Group Dynamics with LLM Facilitation: Evidence from a Charity Allocation Task](https://deepmind.google/research/publications/224297/) - Jun 2026
 
 - **Cognitive Science**
   - [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) - Feb 2026
