@@ -1,6 +1,6 @@
 # Nice 2 Read: AI Papers
 
-170 AI papers and 13 articles worth reading, with **who published each one** and **how often it has been cited**.
+177 AI papers and 15 articles worth reading, with **who published each one** and **how often it has been cited**.
 
 **Jump to:** [Most cited](#most-cited) · [Rising in 2026](#rising-in-2026) · [Browse by institution](#browse-by-institution) · [Browse by topic](#browse-by-topic)
 
@@ -49,7 +49,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 ### Companies
 
 <details>
-<summary><b>Google and Google DeepMind</b> · 39 papers</summary>
+<summary><b>Google and Google DeepMind</b> · 45 papers and articles</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -68,9 +68,14 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [Tree of Thoughts: Deliberate Problem Solving with Large Language Models](https://arxiv.org/abs/2305.10601) | ⭐&nbsp;5,757 | May&nbsp;2023 |
 | [Universal and Transferable Adversarial Attacks on Aligned Language Models](https://arxiv.org/abs/2307.15043) | ⭐&nbsp;4,450 | Jul&nbsp;2023 |
 | [Recurrent Neural Network Regularization](https://arxiv.org/abs/1409.2329) | ⭐&nbsp;3,144 | Sep&nbsp;2014 |
+| [Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model](https://arxiv.org/abs/1911.08265) | ⭐&nbsp;3,040 | Nov&nbsp;2019 |
+| [Dream to Control: Learning Behaviors by Latent Imagination](https://arxiv.org/abs/1912.01603) | ⭐&nbsp;2,927 | Dec&nbsp;2019 |
 | [Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192) | ⭐&nbsp;2,854 | Nov&nbsp;2022 |
 | [World Models](https://arxiv.org/abs/1803.10122) | ⭐&nbsp;2,698 | Mar&nbsp;2018 |
+| [Learning Latent Dynamics for Planning from Pixels](https://arxiv.org/abs/1811.04551) | ⭐&nbsp;2,693 | Nov&nbsp;2018 |
 | [Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning](https://arxiv.org/abs/2503.09516) | ⭐&nbsp;1,993 | Mar&nbsp;2025 |
+| [Mastering Diverse Domains through World Models](https://arxiv.org/abs/2301.04104) | ⭐&nbsp;1,787 | Jan&nbsp;2023 |
+| [Mastering Atari with Discrete World Models](https://arxiv.org/abs/2010.02193) | ⭐&nbsp;1,576 | Oct&nbsp;2020 |
 | [AlphaEvolve: A coding agent for scientific and algorithmic discovery](https://arxiv.org/abs/2506.13131) | ⭐&nbsp;1,520 | Jun&nbsp;2025 |
 | [STaR: Self-Taught Reasoner Bootstrapping Reasoning With Reasoning](https://research.google/pubs/star-self-taught-reasoner-bootstrapping-reasoning-with-reasoning/) | ⭐&nbsp;1,427 | Dec&nbsp;2022 |
 | [Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391) | ⭐&nbsp;1,360 | Feb&nbsp;2024 |
@@ -92,11 +97,12 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [Data Selection for Fine-tuning Vision Language Models via Cross Modal Alignment Trajectories](https://arxiv.org/abs/2510.01454) | 12 | Jul&nbsp;2026 |
 | [Neologism Learning for Controllability and Self-Verbalization](https://openreview.net/forum?id=wyolJ5sGCT) | 11 | Jan&nbsp;2026 |
 | [Give the Drafter a Second Chance to Guess: Parallel Reconsideration for Speculative Decoding](https://arxiv.org/abs/2611.05724) | 0 | Nov&nbsp;2026 |
+| [Genie 3: A new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) | Article | Aug&nbsp;2025 |
 
 </details>
 
 <details>
-<summary><b>OpenAI</b> · 22 papers</summary>
+<summary><b>OpenAI</b> · 23 papers and articles</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -122,6 +128,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [The Shift to Agentic AI: Evidence from Codex](https://arxiv.org/abs/2606.26959) | 25 | Jun&nbsp;2026 |
 | [IH-Challenge: A Training Dataset to Improve Instruction Hierarchy on Frontier LLMs](https://arxiv.org/abs/2603.10521) | 22 | Mar&nbsp;2026 |
 | [Measuring Reward-Seeking via Contrastive Belief Updates](https://arxiv.org/abs/2607.18966) | 10 | Jul&nbsp;2026 |
+| [Video generation models as world simulators](https://openai.com/index/video-generation-models-as-world-simulators/) | Article | Feb&nbsp;2024 |
 
 </details>
 
@@ -156,13 +163,14 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>Meta</b> · 17 papers</summary>
+<summary><b>Meta</b> · 18 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
 | [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | 🏆&nbsp;51,917 | Jun&nbsp;2015 |
 | [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | 🏆&nbsp;23,935 | May&nbsp;2020 |
 | [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243) | ⭐&nbsp;2,048 | Jan&nbsp;2023 |
+| [A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf) | ⭐&nbsp;1,715 | Jun&nbsp;2022 |
 | [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/) | ⭐&nbsp;1,589 | Jun&nbsp;2025 |
 | [Revisiting Feature Prediction for Learning Visual Representations from Video](https://ai.meta.com/research/publications/revisiting-feature-prediction-for-learning-visual-representations-from-video/) | 978 | Feb&nbsp;2024 |
 | [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/abs/2404.19737) | 561 | Apr&nbsp;2024 |
@@ -245,11 +253,12 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>NVIDIA</b> · 3 papers</summary>
+<summary><b>NVIDIA</b> · 4 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
 | [Self-Refine: Iterative Refinement with Self-Feedback](https://proceedings.neurips.cc/paper_files/paper/2023/hash/91edff07232fb1b55a505a9e9f6c0ff3-Abstract-Conference.html) | ⭐&nbsp;6,359 | Dec&nbsp;2023 |
+| [Cosmos World Foundation Model Platform for Physical AI](https://arxiv.org/abs/2501.03575) | ⭐&nbsp;1,287 | Jan&nbsp;2025 |
 | [Learning to Discover at Test Time](https://arxiv.org/abs/2601.16175) | 🔥&nbsp;150 | Jan&nbsp;2026 |
 | [LLM-as-a-Verifier: A General-Purpose Verification Framework](https://arxiv.org/abs/2607.05391) | 59 | Jul&nbsp;2026 |
 
@@ -364,7 +373,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
-<summary><b>NYU</b> · 13 papers</summary>
+<summary><b>NYU</b> · 14 papers</summary>
 
 | Paper | Citations | Date |
 |:--|--:|:--|
@@ -372,6 +381,7 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [GPQA: A Graduate-Level Google-Proof Q&A Benchmark](https://arxiv.org/abs/2311.12022) | ⭐&nbsp;4,332 | Nov&nbsp;2023 |
 | [Recurrent Neural Network Regularization](https://arxiv.org/abs/1409.2329) | ⭐&nbsp;3,144 | Sep&nbsp;2014 |
 | [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243) | ⭐&nbsp;2,048 | Jan&nbsp;2023 |
+| [A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf) | ⭐&nbsp;1,715 | Jun&nbsp;2022 |
 | [Revisiting Feature Prediction for Learning Visual Representations from Video](https://ai.meta.com/research/publications/revisiting-feature-prediction-for-learning-visual-representations-from-video/) | 978 | Feb&nbsp;2024 |
 | [SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training](https://arxiv.org/abs/2501.17161) | 870 | Jan&nbsp;2025 |
 | [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](https://arxiv.org/abs/2603.19312) | 🔥&nbsp;616 | Mar&nbsp;2026 |
@@ -467,6 +477,21 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
+<summary><b>University of Toronto</b> · 7 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 🏆&nbsp;212,951 | Jun&nbsp;2017 |
+| [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) | 🏆&nbsp;178,867 | Dec&nbsp;2014 |
+| [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) | 🏆&nbsp;134,638 | Dec&nbsp;2012 |
+| [Dream to Control: Learning Behaviors by Latent Imagination](https://arxiv.org/abs/1912.01603) | ⭐&nbsp;2,927 | Dec&nbsp;2019 |
+| [Learning Latent Dynamics for Planning from Pixels](https://arxiv.org/abs/1811.04551) | ⭐&nbsp;2,693 | Nov&nbsp;2018 |
+| [Mastering Diverse Domains through World Models](https://arxiv.org/abs/2301.04104) | ⭐&nbsp;1,787 | Jan&nbsp;2023 |
+| [Mastering Atari with Discrete World Models](https://arxiv.org/abs/2010.02193) | ⭐&nbsp;1,576 | Oct&nbsp;2020 |
+
+</details>
+
+<details>
 <summary><b>Mila</b> · 6 papers</summary>
 
 | Paper | Citations | Date |
@@ -521,6 +546,19 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 </details>
 
 <details>
+<summary><b>UCL</b> · 5 papers</summary>
+
+| Paper | Citations | Date |
+|:--|--:|:--|
+| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | 🏆&nbsp;23,935 | May&nbsp;2020 |
+| [Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model](https://arxiv.org/abs/1911.08265) | ⭐&nbsp;3,040 | Nov&nbsp;2019 |
+| [Reasoning Models Struggle to Control their Chains of Thought](https://arxiv.org/abs/2603.05706) | 43 | Mar&nbsp;2026 |
+| [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) | 21 | Feb&nbsp;2026 |
+| [From AGI to ASI](https://arxiv.org/abs/2606.12683) | 13 | Jun&nbsp;2026 |
+
+</details>
+
+<details>
 <summary><b>Harvard</b> · 4 papers</summary>
 
 | Paper | Citations | Date |
@@ -529,18 +567,6 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 | [The Annotated Transformer](https://nlp.seas.harvard.edu/annotated-transformer/) | 92 | 2022 |
 | [There Will Be a Scientific Theory of Deep Learning](https://arxiv.org/abs/2604.21691) | 33 | Apr&nbsp;2026 |
 | [Multiplayer Nash Preference Optimization](https://arxiv.org/abs/2509.23102) | 8 | Apr&nbsp;2026 |
-
-</details>
-
-<details>
-<summary><b>UCL</b> · 4 papers</summary>
-
-| Paper | Citations | Date |
-|:--|--:|:--|
-| [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) | 🏆&nbsp;23,935 | May&nbsp;2020 |
-| [Reasoning Models Struggle to Control their Chains of Thought](https://arxiv.org/abs/2603.05706) | 43 | Mar&nbsp;2026 |
-| [Hybrid neural–cognitive models reveal how memory shapes human reward learning](https://deepmind.google/research/publications/94006/) | 21 | Feb&nbsp;2026 |
-| [From AGI to ASI](https://arxiv.org/abs/2606.12683) | 13 | Jun&nbsp;2026 |
 
 </details>
 
@@ -621,17 +647,6 @@ Open a name to see its papers, most cited first, then its articles. Papers writt
 
 </details>
 
-<details>
-<summary><b>University of Toronto</b> · 3 papers</summary>
-
-| Paper | Citations | Date |
-|:--|--:|:--|
-| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 🏆&nbsp;212,951 | Jun&nbsp;2017 |
-| [Adam: A Method for Stochastic Optimization](https://arxiv.org/abs/1412.6980) | 🏆&nbsp;178,867 | Dec&nbsp;2014 |
-| [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) | 🏆&nbsp;134,638 | Dec&nbsp;2012 |
-
-</details>
-
 ## Browse by Topic
 
 Newest first within each group.
@@ -650,7 +665,8 @@ Newest first within each group.
 | [Model Evaluation](#model-evaluation) | 5 | How to test models, and how tests can mislead |
 | [Self-Improving AI](#self-improving-ai) | 13 | Systems that learn from their own output or rewrite their own scaffolding |
 | [Code Generation](#code-generation) | 4 | Models that write software |
-| [Vision and World Models](#vision-and-world-models) | 15 | Understanding images and video |
+| [Visual Understanding](#visual-understanding) | 8 | Recognizing and describing what is in an image |
+| [World Models](#world-models) | 16 | Models that learn how the world works, to predict, plan and act |
 | [Image and Video Generation](#image-and-video-generation) | 7 | Creating images and video |
 | [Speech](#speech) | 3 | Recognizing and producing speech |
 | [Robotics](#robotics) | 2 | Models that control robots in the physical world |
@@ -900,26 +916,7 @@ Newest first within each group.
 | [DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence](https://arxiv.org/abs/2401.14196) | DeepSeek, Peking University | ⭐&nbsp;2,138 | Jan&nbsp;2024 |
 | [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374) | OpenAI | 🏆&nbsp;13,814 | Jul&nbsp;2021 |
 
-### Vision and World Models
-
-#### World Models (JEPA)
-
-| Paper | Published by | Citations | Date |
-|:--|:--|--:|:--|
-| [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](https://arxiv.org/abs/2603.19312) | Mila, NYU, Samsung, Brown | 🔥&nbsp;616 | Mar&nbsp;2026 |
-| [V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning](https://arxiv.org/abs/2603.14482) | Meta, University of Zaragoza | 🔥&nbsp;314 | Mar&nbsp;2026 |
-| [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/) | Meta, Mila | ⭐&nbsp;1,589 | Jun&nbsp;2025 |
-| [Revisiting Feature Prediction for Learning Visual Representations from Video](https://ai.meta.com/research/publications/revisiting-feature-prediction-for-learning-visual-representations-from-video/) | Meta, Inria, ENS Paris, NYU and others | 978 | Feb&nbsp;2024 |
-| [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243) | Meta, McGill, Mila, NYU | ⭐&nbsp;2,048 | Jan&nbsp;2023 |
-
-#### Generative World Models
-
-| Paper | Published by | Citations | Date |
-|:--|:--|--:|:--|
-| [Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391) | Google DeepMind, UBC | ⭐&nbsp;1,360 | Feb&nbsp;2024 |
-| [World Models](https://arxiv.org/abs/1803.10122) | Google, NNAISENSE, IDSIA | ⭐&nbsp;2,698 | Mar&nbsp;2018 |
-
-#### Visual Understanding
+### Visual Understanding
 
 | Paper | Published by | Citations | Date |
 |:--|:--|--:|:--|
@@ -931,6 +928,39 @@ Newest first within each group.
 | [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385) | Microsoft | 🏆&nbsp;254,900 | Dec&nbsp;2015 |
 | [You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640) | University of Washington, Allen Institute for AI, Meta | 🏆&nbsp;51,917 | Jun&nbsp;2015 |
 | [ImageNet Classification with Deep Convolutional Neural Networks](https://proceedings.neurips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf) | University of Toronto | 🏆&nbsp;134,638 | Dec&nbsp;2012 |
+
+### World Models
+
+#### Learning by Imagination
+
+| Paper | Published by | Citations | Date |
+|:--|:--|--:|:--|
+| [Mastering Diverse Domains through World Models](https://arxiv.org/abs/2301.04104) | Google DeepMind, University of Toronto | ⭐&nbsp;1,787 | Jan&nbsp;2023 |
+| [Mastering Atari with Discrete World Models](https://arxiv.org/abs/2010.02193) | Google, University of Toronto | ⭐&nbsp;1,576 | Oct&nbsp;2020 |
+| [Dream to Control: Learning Behaviors by Latent Imagination](https://arxiv.org/abs/1912.01603) | University of Toronto, Google | ⭐&nbsp;2,927 | Dec&nbsp;2019 |
+| [Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model](https://arxiv.org/abs/1911.08265) | Google DeepMind, UCL | ⭐&nbsp;3,040 | Nov&nbsp;2019 |
+| [Learning Latent Dynamics for Planning from Pixels](https://arxiv.org/abs/1811.04551) | Google, University of Toronto, University of Michigan | ⭐&nbsp;2,693 | Nov&nbsp;2018 |
+
+#### Joint-Embedding Prediction (JEPA)
+
+| Paper | Published by | Citations | Date |
+|:--|:--|--:|:--|
+| [LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels](https://arxiv.org/abs/2603.19312) | Mila, NYU, Samsung, Brown | 🔥&nbsp;616 | Mar&nbsp;2026 |
+| [V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning](https://arxiv.org/abs/2603.14482) | Meta, University of Zaragoza | 🔥&nbsp;314 | Mar&nbsp;2026 |
+| [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://ai.meta.com/research/publications/v-jepa-2-self-supervised-video-models-enable-understanding-prediction-and-planning/) | Meta, Mila | ⭐&nbsp;1,589 | Jun&nbsp;2025 |
+| [Revisiting Feature Prediction for Learning Visual Representations from Video](https://ai.meta.com/research/publications/revisiting-feature-prediction-for-learning-visual-representations-from-video/) | Meta, Inria, ENS Paris, NYU and others | 978 | Feb&nbsp;2024 |
+| [Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture](https://arxiv.org/abs/2301.08243) | Meta, McGill, Mila, NYU | ⭐&nbsp;2,048 | Jan&nbsp;2023 |
+| [A Path Towards Autonomous Machine Intelligence](https://openreview.net/forum?id=BZ5a1r-kVsf) | NYU, Meta | ⭐&nbsp;1,715 | Jun&nbsp;2022 |
+
+#### Generative World Models
+
+| Paper | Published by | Citations | Date |
+|:--|:--|--:|:--|
+| [Genie 3: A new frontier for world models](https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/) | Google DeepMind | Article | Aug&nbsp;2025 |
+| [Cosmos World Foundation Model Platform for Physical AI](https://arxiv.org/abs/2501.03575) | NVIDIA | ⭐&nbsp;1,287 | Jan&nbsp;2025 |
+| [Genie: Generative Interactive Environments](https://arxiv.org/abs/2402.15391) | Google DeepMind, UBC | ⭐&nbsp;1,360 | Feb&nbsp;2024 |
+| [Video generation models as world simulators](https://openai.com/index/video-generation-models-as-world-simulators/) | OpenAI | Article | Feb&nbsp;2024 |
+| [World Models](https://arxiv.org/abs/1803.10122) | Google, NNAISENSE, IDSIA | ⭐&nbsp;2,698 | Mar&nbsp;2018 |
 
 ### Image and Video Generation
 
@@ -1021,7 +1051,7 @@ Newest first within each group.
 
 ## About the Numbers
 
-- **Citations** come from [Semantic Scholar](https://www.semanticscholar.org/), collected in late December 2026. They are a snapshot and will grow. † This count is from [OpenAlex](https://openalex.org/), because Semantic Scholar had no complete record; OpenAlex often counts higher.
+- **Citations** come from [Semantic Scholar](https://www.semanticscholar.org/), collected between late December 2026 and early January 2027. They are a snapshot and will grow. † This count is from [OpenAlex](https://openalex.org/), because Semantic Scholar had no complete record; OpenAlex often counts higher.
 - **Article** marks blog posts and guides, which do not get citation counts. **–** means no count was found for a paper.
 - **Newer papers have had less time to be cited**, so a low number on a 2026 paper says little about its quality.
 - **Published by** lists the authors' institutions as given on the paper, or the author’s name for a personal blog. “and others” means the list was shortened.
